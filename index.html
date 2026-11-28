@@ -420,6 +420,24 @@ footer{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.0
   .pane{display:block!important;break-inside:avoid;margin-top:16px}
   .card{box-shadow:none}
 }
+
+/* ---------- latest guides (cards filled from /guides/feed.json) ---------- */
+.hg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.hg-all{border:1px solid var(--line-2);background:#fff;color:var(--fg);flex-shrink:0}
+.hg-all:hover{border-color:var(--fg)}
+.hg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hg-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);transition:.15s}
+.hg-card:hover{box-shadow:var(--shadow-card);transform:translateY(-2px)}
+.hg-card .hg-im{display:block;aspect-ratio:1200/630;background:var(--ink);overflow:hidden}
+.hg-card .hg-im img{display:block;width:100%;height:100%;object-fit:cover}
+.hg-card .hg-bd{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1}
+.hg-cat{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--signal)}
+.hg-card b{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--fg);text-wrap:balance}
+.hg-card p{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.hg-meta{margin-top:auto;padding-top:10px;font-size:13px;color:var(--muted-2)}
+.hg-empty{padding:24px;gap:10px;grid-column:span 3}
+@media (max-width:900px){.hg-grid{grid-template-columns:1fr 1fr}.hg-empty{grid-column:span 2}}
+@media (max-width:640px){.hg-head{flex-direction:column;align-items:flex-start;margin-bottom:28px}.hg-grid{grid-template-columns:1fr}.hg-empty{grid-column:auto}}
 </style>
 </head>
 <body>
@@ -443,6 +461,7 @@ footer{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.0
           <a href="/internal-link-checker/" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span><span><b>Internal link checker</b><span>Every internal and external link, with its anchor text</span></span></a>
         </div>
       </div>
+      <a href="/guides/">Guides</a>
       <a href="#how">How it works</a>
       <a href="#ideal">Ideal density</a>
       <a href="#method">Method</a>
@@ -700,6 +719,17 @@ status: <span class="g">IN_RANGE</span></pre>
   </div>
 </section>
 
+<section class="sec soft" id="guides" aria-labelledby="guidesTitle">
+  <div class="wrap">
+    <div class="hg-head">
+      <div><span class="eb">From the blog</span><h2 class="h2" id="guidesTitle">Latest guides</h2>
+        <p class="sub">Plain-English answers on keyword density, placement and on-page SEO, with formulas, worked examples and calculators.</p></div>
+      <a class="btn hg-all" href="/guides/">All guides <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    </div>
+    <div class="hg-grid" id="hgGrid"><a class="hg-card hg-empty" href="/guides/"><span class="hg-cat">Guides</span><b>Browse every keyword density and on-page SEO guide</b><span class="hg-meta">keyworddensitychecker.co/guides/</span></a></div>
+  </div>
+</section>
+
 <section class="cta">
   <div class="wrap">
     <span class="eb">Start your check</span>
@@ -717,7 +747,7 @@ status: <span class="g">IN_RANGE</span></pre>
   <div class="wrap">
     <div class="fcols">
       <div><h4>Tools</h4><a href="#checker" data-goto="keywords">Keyword density checker</a><a href="#checker" data-goto="placement">Keyword placement audit</a><a href="#checker" data-goto="distribution">Keyword distribution map</a><a href="#checker" data-goto="readability">Word counter</a><a href="#checker" data-goto="compare">Competitor density compare</a><a href="/internal-link-checker/">Internal link checker</a></div>
-      <div><h4>Guides</h4><a href="#ideal">What is keyword density?</a><a href="#ideal">Ideal keyword density</a><a href="#faq">Keyword stuffing, explained</a><a href="#compare-tools">Ways to check density</a></div>
+      <div><h4>Guides</h4><a href="/guides/">All guides</a><a href="#ideal">What is keyword density?</a><a href="#ideal">Ideal keyword density</a><a href="#faq">Keyword stuffing, explained</a><a href="#compare-tools">Ways to check density</a></div>
       <div><h4>Company</h4><a href="#method">Our method</a><a href="#how">How it works</a><a href="mailto:hello@keyworddensitychecker.co">Contact</a></div>
       <div><h4>Legal</h4><a href="#method">Privacy</a><a href="#faq">Terms of use</a></div>
     </div>
@@ -1425,6 +1455,22 @@ $('#txt').addEventListener('input', e => {
   if (e.target.value !== SAMPLE && $('#kw1').value === SAMPLE_KW[0] && $('#kw2').value === SAMPLE_KW[1]) { $('#kw1').value = ''; $('#kw2').value = ''; }
 });
 restore();
+})();
+</script>
+<script>
+// Latest guides: the newest 3 from /guides/feed.json (rebuilt by the blog each time a guide is published).
+(() => {
+  const grid = document.getElementById('hgGrid');
+  if (!grid || !window.fetch) return;
+  const esc = s => String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+  fetch('/guides/feed.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).then(feed => {
+    const items = feed && Array.isArray(feed.items) ? feed.items.slice(0, 3) : [];
+    if (!items.length) return;
+    grid.innerHTML = items.map(g => '<a class="hg-card" href="' + esc(g.url) + '">' +
+      (g.image ? '<span class="hg-im"><img src="' + esc(g.image) + '" alt="' + esc(g.image_alt) + '" loading="lazy" width="1200" height="630"></span>' : '') +
+      '<span class="hg-bd"><span class="hg-cat">' + esc(g.category) + '</span><b>' + esc(g.title) + '</b><p>' + esc(g.dek) + '</p>' +
+      '<span class="hg-meta">' + esc(g.date_label) + ' · ' + esc(g.minutes) + ' min read</span></span></a>').join('');
+  }).catch(() => {});
 })();
 </script>
 </body>

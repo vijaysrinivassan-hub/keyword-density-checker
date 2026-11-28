@@ -1,0 +1,16 @@
+{
+ "updated": "2026-11-28",
+ "items": [
+  {
+   "title": "What is keyword density in SEO?",
+   "url": "/guides/what-is-keyword-density-in-seo/",
+   "dek": "The formula with worked examples and a calculator, what Google's own documentation says about repeating keywords, a sensible range to check a draft against, and where your keyword should go instead.",
+   "category": "Keyword density",
+   "date": "2026-11-28",
+   "date_label": "28 Nov 2026",
+   "minutes": 14,
+   "image": "/guides/what-is-keyword-density-in-seo/keyword-density-formula.png",
+   "image_alt": "Keyword density formula card: keyword uses divided by total words, times 100, with the example 10 uses in 500 words equals 2%"
+  }
+ ]
+}
