@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-30",
  "items": [
+  {
+   "title": "Keyword stuffing: examples and how to fix it",
+   "url": "/guides/keyword-stuffing/",
+   "dek": "Google's own definition, before-and-after rewrites of every common form, what the spam policies and manual actions say, and a step-by-step way to check and fix your own page.",
+   "category": "Keyword stuffing",
+   "date": "2026-11-30",
+   "date_label": "30 Nov 2026",
+   "minutes": 15,
+   "image": "/guides/keyword-stuffing/keyword-stuffing-definition.png",
+   "image_alt": "Keyword stuffing definition card quoting Google's spam policies: filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results"
+  },
   {
    "title": "What is keyword density in SEO?",
    "url": "/guides/what-is-keyword-density-in-seo/",

@@ -1,0 +1,889 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Keyword Stuffing: What It Is, Examples &amp; How to Avoid It</title>
+<meta name="description" content="Keyword stuffing is overloading a page with a keyword to rank. See before-and-after examples, what Google&#x27;s spam policies say, and how to check and fix a page.">
+<link rel="canonical" href="https://keyworddensitychecker.co/guides/keyword-stuffing/">
+<meta name="author" content="Vijay Srinivassan">
+<meta property="og:type" content="article">
+<meta property="og:title" content="Keyword Stuffing: What It Is, What It Looks Like and How to Fix It">
+<meta property="og:description" content="Keyword stuffing is overloading a page with a keyword to rank. See before-and-after examples, what Google&#x27;s spam policies say, and how to check and fix a page.">
+<meta property="og:url" content="https://keyworddensitychecker.co/guides/keyword-stuffing/">
+<meta property="og:image" content="https://keyworddensitychecker.co/guides/keyword-stuffing/keyword-stuffing-definition.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta property="article:published_time" content="2026-11-30">
+<meta property="article:modified_time" content="2026-11-30">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@graph":[{"@type":"BlogPosting","headline":"Keyword Stuffing: What It Is, What It Looks Like and How to Fix It","description":"Keyword stuffing is overloading a page with a keyword to rank. See before-and-after examples, what Google's spam policies say, and how to check and fix a page.","url":"https://keyworddensitychecker.co/guides/keyword-stuffing/","mainEntityOfPage":"https://keyworddensitychecker.co/guides/keyword-stuffing/","datePublished":"2026-11-30","dateModified":"2026-11-30","author":{"@type":"Person","name":"Vijay Srinivassan","url":"https://keyworddensitychecker.co/guides/author/vijay-srinivassan/","jobTitle":"AEO Strategist","worksFor":{"@type":"Organization","name":"Maximus Labs","url":"https://www.maximuslabs.ai/"},"knowsAbout":["Answer engine optimisation (AEO)","Generative engine optimisation (GEO)","On-page SEO","Keyword research","Content strategy"]},"publisher":{"@type":"Organization","name":"Keyword Density Checker","url":"https://keyworddensitychecker.co/"},"wordCount":3429,"inLanguage":"en","articleSection":"Keyword stuffing","image":"https://keyworddensitychecker.co/guides/keyword-stuffing/keyword-stuffing-definition.png","about":"keyword stuffing"},{"@type":"BreadcrumbList","itemListElement":[{"@type":"ListItem","position":1,"name":"Keyword Density Checker","item":"https://keyworddensitychecker.co/"},{"@type":"ListItem","position":2,"name":"Guides","item":"https://keyworddensitychecker.co/guides/"},{"@type":"ListItem","position":3,"name":"Keyword Stuffing: What It Is, What It Looks Like and How to Fix It","item":"https://keyworddensitychecker.co/guides/keyword-stuffing/"}]},{"@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Is keyword stuffing illegal?","acceptedAnswer":{"@type":"Answer","text":"No. Keyword stuffing is not a crime. It breaks Google's spam policies, which are rules for appearing in Google Search, not laws. The consequence is in search: Google says pages that violate its policies may rank lower or not appear in results at all."}},{"@type":"Question","name":"How many times can I use a keyword before it counts as stuffing?","acceptedAnswer":{"@type":"Answer","text":"Google publishes no number. Its spam policies describe stuffing by intent and effect: keywords repeated until they sound unnatural, or placed in lists and out of context to manipulate rankings. Use the keyword once in the title, H1, URL and opening paragraph, then only where a sentence needs it. If a passage reads badly aloud, it has too many."}},{"@type":"Question","name":"Does Google penalize keyword stuffing?","acceptedAnswer":{"@type":"Answer","text":"Yes. Keyword stuffing is listed in Google's spam policies. Google detects violations with automated systems and human review, and a human reviewer can issue a manual action called \"Hidden text and/or keyword stuffing\". Affected pages may rank lower or be removed from results until the issue is fixed and a review is requested."}},{"@type":"Question","name":"Is keyword stuffing good for SEO?","acceptedAnswer":{"@type":"Answer","text":"No. It puts a page at risk under Google's spam policies, and Google's SEO Starter Guide says excessive repetition is tiring for users. Google also says its language matching systems can understand a page without the exact terms repeated, so stuffing adds risk without adding relevance."}},{"@type":"Question","name":"What is a good keyword density to stay safe?","acceptedAnswer":{"@type":"Answer","text":"There is no Google-approved density. Many writers use a range of about 0.5% to 2.5% as a guardrail, and some tools flag anything above 3%, but these are rules of thumb. Compare your page with the pages that rank for the same keyword, and read it aloud before trusting any number."}},{"@type":"Question","name":"How do I optimize content without keyword stuffing?","acceptedAnswer":{"@type":"Answer","text":"Write the draft for the reader first. Then place the main keyword in the title tag, H1, URL slug, meta description and first paragraph, and use pronouns, synonyms and specific details everywhere else. Keep each page focused on one main keyword and a few close variations, and check density after the edit, not while writing."}}]}]}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --ink:#141416; --ink-2:#1c1c1f; --ink-3:#0f0f11;
+  --fg:#0b0b0d; --text:#262626; --muted:#404040; --muted-2:#737373; --faint:#a3a3a3;
+  --line:#e5e5e5; --line-2:#d4d4d4; --soft:#f5f5f5; --soft-2:#fafafa; --white:#fff;
+  --signal:#c53a15; --signal-hi:#ff6b42; --signal-tint:rgba(197,58,21,.06); --signal-ring:rgba(197,58,21,.4);
+  --amber:#ffb33e; --green:#1f9d55; --green-hi:#3ccf7e; --red:#e5484d;
+  --r-card:0; --r-opt:0; --r-btn:0;
+  --shadow-card:0 24px 60px -30px rgba(20,20,22,.4);
+  --shadow-sm:0 1px 3px rgba(0,0,0,.1),0 1px 2px -1px rgba(0,0,0,.1);
+  --mono:"JetBrains Mono",ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth;scroll-padding-top:80px}
+body{font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif;font-size:16px;line-height:1.5;color:var(--fg);background:var(--white);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+button,input,select,textarea{font:inherit;color:inherit}
+button{cursor:pointer;background:none;border:0}
+.wrap{max-width:1280px;margin:0 auto;padding:0 32px}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0)}
+
+/* ---------- header ---------- */
+.hdr{position:fixed;top:0;left:0;right:0;z-index:50;background:rgba(20,20,22,.86);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid rgba(255,255,255,.06)}
+.hdr .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.logo{display:flex;align-items:center;gap:10px;color:#fff;font-weight:800;font-size:12.5px;letter-spacing:.02em;text-transform:uppercase;white-space:nowrap}
+.logo svg{width:30px;height:22px;flex-shrink:0}
+.nav{display:flex;align-items:center;gap:2px}
+.nav>a,.nav .dd>button{font-size:14px;font-weight:500;color:rgba(255,255,255,.72);padding:7px 12px;border-radius:0;transition:.15s;display:flex;align-items:center;gap:4px}
+.nav>a:hover,.nav .dd>button:hover,.nav .dd.open>button{color:#fff;background:rgba(255,255,255,.1)}
+.dd{position:relative}
+.dd svg{width:12px;height:12px;opacity:.7}
+.dd-menu{position:absolute;top:calc(100% + 8px);left:-8px;width:300px;background:#fff;border:1px solid rgba(0,0,0,.08);border-radius:0;box-shadow:0 24px 60px -20px rgba(20,20,22,.45);padding:8px;display:none}
+.dd.open .dd-menu{display:block}
+.dd-menu a{display:flex;gap:12px;padding:10px;border-radius:0;color:var(--fg)}
+.dd-menu a:hover{background:var(--soft)}
+.dd-menu .ic{width:34px;height:34px;border-radius:0;background:var(--soft);display:grid;place-items:center;flex-shrink:0;color:var(--text)}
+.dd-menu .ic svg{width:17px;height:17px;opacity:1}
+.dd-menu b{display:block;font-size:14px;font-weight:600}
+.dd-menu span{display:block;font-size:12.5px;color:var(--muted-2);line-height:1.35}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-size:14px;font-weight:600;border-radius:0;padding:0 20px;height:44px;white-space:nowrap;transition:.15s}
+.btn svg{width:16px;height:16px}
+.btn-signal{background:var(--signal);color:#fff}
+.btn-signal:hover{background:#ad3212}
+.btn-ghost-dark{color:#fff;border:1px solid rgba(255,255,255,.18)}
+.btn-ghost-dark:hover{background:rgba(255,255,255,.08)}
+.btn-sm{height:38px;padding:0 16px}
+.menu-btn{display:none;color:#fff;width:40px;height:40px;border-radius:0;place-items:center}
+.menu-btn svg{width:22px;height:22px}
+
+/* ---------- hero ---------- */
+.hero{background:var(--ink);color:#fff;padding:100px 0 84px;position:relative}
+.hero h1{font-size:clamp(28px,3.4vw,40px);font-weight:700;line-height:1.1;letter-spacing:-.03em}
+.hero p.lead{font-size:16px;color:rgba(255,255,255,.62);margin-top:8px;text-wrap:pretty}
+.hero-row{display:flex;justify-content:space-between;align-items:flex-start;gap:32px}
+.hero-main{min-width:0}
+.peek{flex:0 0 330px;display:flex;flex-direction:column;gap:8px;padding:14px 16px;border:1px solid rgba(255,255,255,.16);background:rgba(255,255,255,.04);color:#fff;transition:border-color .15s,background .15s}
+.peek:hover{border-color:var(--signal-hi);background:rgba(255,107,66,.08)}
+.peek-eb{font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--signal-hi)}
+.peek-q{font-size:14.5px;font-weight:600;line-height:1.35}
+.peek-stats{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid rgba(255,255,255,.1);border-bottom:1px solid rgba(255,255,255,.1)}
+.peek-stats span{padding:6px 0;font-size:11.5px;color:rgba(255,255,255,.5);display:flex;flex-direction:column}
+.peek-stats span+span{padding-left:10px;border-left:1px solid rgba(255,255,255,.1)}
+.peek-stats b{font-size:18px;font-weight:700;color:#fff;font-variant-numeric:tabular-nums;line-height:1.2}
+.peek-go{font-size:13px;font-weight:600;color:var(--signal-hi)}
+.progress{margin-top:10px}
+.pg-top{display:flex;justify-content:space-between;gap:12px;font-size:12.5px;color:var(--muted);margin-bottom:6px}
+.pg-top b{font-variant-numeric:tabular-nums;color:var(--fg);font-weight:600}
+.pg-track{height:6px;background:var(--soft)}
+.pg-track i{display:block;height:100%;width:0;background:var(--signal);transition:width .12s linear}
+
+/* ---------- checker ---------- */
+.checker{background:var(--soft-2);padding:0 0 96px}
+.checker .grid{display:grid;grid-template-columns:minmax(0,1fr) 384px;gap:24px;align-items:start;margin-top:-52px;position:relative}
+.card{background:#fff;border:1px solid rgba(0,0,0,.1);border-radius:0;box-shadow:var(--shadow-sm);padding:28px}
+.step{font-size:15px;font-weight:600;color:var(--fg);margin-bottom:12px;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.step small{font-weight:400;color:var(--muted-2);font-size:13px}
+.blk+.blk{margin-top:28px}
+.seg{display:inline-flex;background:var(--soft);border-radius:0;padding:4px;gap:2px;flex-wrap:wrap}
+.seg button{font-size:13.5px;font-weight:500;color:var(--muted);padding:7px 14px;border-radius:0;transition:.15s;white-space:nowrap}
+.seg button:hover{color:var(--fg)}
+.seg button.on{background:#fff;color:var(--fg);box-shadow:var(--shadow-sm);font-weight:600}
+.seg button .ct{font-size:11.5px;color:var(--faint);margin-left:4px;font-weight:500}
+.toolbar{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:12px}
+.tb-actions{display:flex;gap:6px;flex-wrap:wrap}
+.chip-btn{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:500;color:var(--text);border:1px solid var(--line);border-radius:0;padding:6px 12px;background:#fff;transition:.15s}
+.chip-btn:hover{border-color:var(--line-2);background:var(--soft-2)}
+.chip-btn svg{width:14px;height:14px}
+textarea,.inp{width:100%;border:1px solid var(--line-2);border-radius:0;background:#fff;padding:12px 14px;font-size:15px;line-height:1.55;outline:none;transition:border-color .15s,box-shadow .15s}
+textarea:focus,.inp:focus{border-color:var(--signal);box-shadow:0 0 0 3px rgba(197,58,21,.12)}
+textarea{min-height:260px;resize:vertical;font-size:14.5px}
+.inp{padding:10px 12px;font-size:14.5px}
+.url-row{display:flex;gap:8px}
+.url-row .inp{flex:1}
+.btn-dark{background:var(--ink);color:#fff;border-radius:0;padding:0 18px;font-size:14px;font-weight:600;white-space:nowrap}
+.btn-dark:hover{background:#2a2a2e}
+.btn-dark:disabled{opacity:.5;cursor:wait}
+.note{font-size:12.5px;color:var(--muted-2);margin-top:8px;line-height:1.45}
+.note.err{color:var(--red)}
+.note.ok{color:var(--green)}
+.fetched{margin-top:12px;border:1px solid var(--line);border-radius:0;background:var(--soft-2);padding:12px 14px;font-size:13.5px;display:none}
+.fetched.show{display:block}
+.fetched b{display:block;font-weight:600;color:var(--fg);margin-bottom:2px}
+.fetched span{color:var(--muted-2)}
+.kw-grid{display:grid;grid-template-columns:1fr 1.4fr 170px;gap:12px}
+.fld label{display:block;font-size:12.5px;font-weight:500;color:var(--muted);margin-bottom:6px}
+.range-in{display:flex;align-items:center;gap:6px;font-size:13px;color:var(--muted-2)}
+.range-in .inp{width:64px;text-align:center;padding:10px 6px}
+details.settings{margin-top:16px;border:1px solid var(--line);border-radius:0}
+details.settings summary{list-style:none;cursor:pointer;padding:12px 16px;font-size:14px;font-weight:600;display:flex;align-items:center;justify-content:space-between}
+details.settings summary::-webkit-details-marker{display:none}
+details.settings summary span{font-size:12.5px;font-weight:400;color:var(--muted-2)}
+details.settings[open] summary{border-bottom:1px solid var(--line)}
+.set-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:10px 24px;padding:16px}
+.opt{display:flex;align-items:center;justify-content:space-between;gap:12px;font-size:13.5px;color:var(--text)}
+.opt small{display:block;font-size:12px;color:var(--muted-2)}
+.opt select,.opt input[type=number]{border:1px solid var(--line-2);border-radius:0;padding:5px 8px;font-size:13px;background:#fff;max-width:170px}
+.opt input[type=number]{width:64px}
+.switch{position:relative;width:36px;height:20px;flex-shrink:0}
+.switch input{opacity:0;width:0;height:0;position:absolute}
+.switch span{position:absolute;inset:0;background:var(--line-2);border-radius:0;transition:.15s}
+.switch span::after{content:"";position:absolute;width:16px;height:16px;left:2px;top:2px;background:#fff;border-radius:0;transition:.15s;box-shadow:0 1px 2px rgba(0,0,0,.2)}
+.switch input:checked+span{background:var(--signal)}
+.switch input:checked+span::after{transform:translateX(16px)}
+.switch input:focus-visible+span{outline:2px solid var(--signal);outline-offset:2px}
+.set-full{grid-column:1/-1}
+.set-full .inp{margin-top:6px;font-size:13.5px}
+.rtabs{display:flex;gap:2px;border-bottom:1px solid var(--line);margin-bottom:18px;overflow-x:auto;scrollbar-width:none}
+.rtabs::-webkit-scrollbar{display:none}
+.rtabs button{font-size:14px;font-weight:500;color:var(--muted-2);padding:10px 14px;border-bottom:2px solid transparent;margin-bottom:-1px;white-space:nowrap}
+.rtabs button:hover{color:var(--fg)}
+.rtabs button.on{color:var(--fg);border-bottom-color:var(--signal);font-weight:600}
+.pane{display:none}
+.pane.on{display:block}
+.empty{padding:36px 16px;text-align:center;color:var(--muted-2);font-size:14px;border:1px dashed var(--line-2);border-radius:0}
+.tbl-tools{display:flex;justify-content:space-between;gap:10px;flex-wrap:wrap;margin-bottom:12px}
+.search{position:relative}
+.search input{padding-left:32px;width:220px}
+.search svg{position:absolute;left:10px;top:50%;transform:translateY(-50%);width:15px;height:15px;color:var(--faint)}
+.tbl{width:100%;border-collapse:collapse;font-size:14px}
+.tbl th{font-size:11px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--muted-2);text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);white-space:nowrap;user-select:none}
+.tbl th[data-sort]{cursor:pointer}
+.tbl th[data-sort]:hover{color:var(--fg)}
+.tbl th .arr{color:var(--signal)}
+.tbl td{padding:9px 10px;border-bottom:1px solid var(--soft);vertical-align:middle}
+.tbl td.num,.tbl th.num{text-align:right;font-variant-numeric:tabular-nums}
+.tbl td.rank{color:var(--faint);width:36px;font-variant-numeric:tabular-nums}
+.tbl tbody tr{cursor:pointer;transition:background .1s}
+.tbl tbody tr:hover{background:var(--soft-2)}
+.tbl tbody tr.sel{background:var(--signal-tint)}
+.tbl tbody tr.sel td:first-child{box-shadow:inset 2px 0 0 var(--signal)}
+.tbl .kw{font-weight:500;color:var(--fg);word-break:break-word}
+.bar{width:22%;min-width:70px}
+.bar i{display:block;height:6px;border-radius:0;background:var(--ink);min-width:2px}
+tr.sel .bar i{background:var(--signal)}
+.badge{display:inline-block;font-size:10.5px;font-weight:600;letter-spacing:.04em;padding:1px 6px;border-radius:0;margin-left:6px;vertical-align:1px;background:var(--soft);color:var(--muted)}
+.badge.hot{background:rgba(229,72,77,.1);color:#c52a30}
+.badge.tgt{background:var(--signal-tint);color:var(--signal)}
+.use{font-size:12px;font-weight:600;color:var(--signal);opacity:0;padding:3px 8px;border-radius:0;white-space:nowrap}
+tr:hover .use,.use:focus{opacity:1}
+.use:hover{background:var(--signal-tint)}
+.more{margin-top:12px;text-align:center}
+.legend{display:flex;gap:14px;flex-wrap:wrap;font-size:12.5px;color:var(--muted);margin-bottom:12px}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:0;vertical-align:-2px;margin-right:6px}
+.hl{max-height:520px;overflow:auto;border:1px solid var(--line);border-radius:0;padding:18px 20px;font-size:14.5px;line-height:1.75;white-space:pre-wrap;word-wrap:break-word;color:var(--text);background:#fff}
+mark{border-radius:0;padding:0 1px;color:var(--fg)}
+mark.k1{background:rgba(255,107,66,.28);box-shadow:inset 0 -2px 0 var(--signal)}
+mark.k2{background:rgba(60,140,255,.18);box-shadow:inset 0 -2px 0 #2f6fd6}
+mark.k3{background:rgba(255,179,62,.45)}
+.pl-tbl td.st{text-align:center;width:1%}
+.pl-tbl th.st{text-align:center}
+.mk{display:inline-grid;place-items:center;width:24px;height:24px;border-radius:0}
+.mk svg{width:14px;height:14px}
+.mk.y{background:rgba(31,157,85,.12);color:var(--green)}
+.mk.n{background:rgba(229,72,77,.1);color:#c52a30}
+.mk.na{background:var(--soft);color:var(--faint);font-size:12px}
+.pl-tbl td small{display:block;color:var(--muted-2);font-size:12px;line-height:1.35;margin-top:1px}
+.snippet{margin-top:18px;border:1px solid var(--line);border-radius:0;padding:16px 18px;background:var(--soft-2)}
+.snippet .eb{margin-bottom:10px}
+.snippet dl{display:grid;grid-template-columns:120px 1fr;gap:8px 14px;font-size:13.5px}
+.snippet dt{color:var(--muted-2)}
+.snippet dd{color:var(--fg);word-break:break-word}
+.snippet dd em{font-style:normal;color:var(--muted-2);font-size:12px;margin-left:6px}
+.dist-head{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:14px}
+.heat{display:grid;grid-template-columns:repeat(20,1fr);gap:4px;align-items:end;height:120px;padding:10px 12px 0;border:1px solid var(--line);border-radius:0;border-bottom-left-radius:0;border-bottom-right-radius:0;background:#fff}
+.heat div{background:var(--signal);border-radius:0;min-height:3px;position:relative}
+.heat div.z{background:var(--line)}
+.heat-axis{display:flex;justify-content:space-between;font-size:11.5px;color:var(--muted-2);border:1px solid var(--line);border-top:0;border-radius:0;padding:6px 12px;background:var(--soft-2)}
+.callout{margin-top:14px;font-size:13.5px;color:var(--text);background:var(--soft-2);border:1px solid var(--line);border-radius:0;padding:12px 14px}
+.callout b{font-weight:600}
+.sec-tbl{margin-top:22px}
+.tiles{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+.tile{border:1px solid var(--line);border-radius:0;padding:14px 16px;background:#fff}
+.tile .l{font-size:12px;color:var(--muted-2)}
+.tile .v{font-size:22px;font-weight:700;letter-spacing:-.02em;margin-top:2px;font-variant-numeric:tabular-nums}
+.tile .s{font-size:12px;color:var(--muted-2);margin-top:2px}
+.tile.big{grid-column:span 3;display:flex;align-items:center;gap:20px}
+.tile.big .v{font-size:40px}
+.read-bar{flex:1;height:8px;border-radius:0;background:linear-gradient(90deg,#e5484d,#ffb33e 45%,#1f9d55);position:relative}
+.read-bar i{position:absolute;top:-5px;width:4px;height:18px;border-radius:0;background:var(--ink);transform:translateX(-2px)}
+.cmp-in{display:grid;gap:10px;margin-bottom:18px}
+.cmp-in textarea{min-height:120px}
+.diff-up{color:var(--green);font-weight:600}
+.diff-dn{color:#c52a30;font-weight:600}
+
+/* results panel (dark) */
+.panel{position:sticky;top:88px;background:var(--ink);color:#fff;border:1px solid rgba(0,0,0,.1);border-radius:0;box-shadow:0 20px 25px -5px rgba(0,0,0,.1),0 8px 10px -6px rgba(0,0,0,.1);overflow:hidden}
+.p-top{padding:22px 22px 18px}
+.eb-d{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5)}
+.p-kw{font-size:13.5px;color:rgba(255,255,255,.75);margin-top:6px;word-break:break-word}
+.p-val{display:flex;align-items:baseline;gap:12px;margin-top:4px}
+.p-val b{font-size:44px;font-weight:700;letter-spacing:-.03em;font-variant-numeric:tabular-nums;line-height:1.1}
+.status{display:inline-flex;align-items:center;gap:6px;font-size:12px;font-weight:600;padding:3px 10px;border-radius:0;background:rgba(255,255,255,.1);color:rgba(255,255,255,.8)}
+.status i{width:7px;height:7px;border-radius:50%;background:currentColor}
+.status.ok{color:var(--green-hi);background:rgba(60,207,126,.12)}
+.status.lo{color:var(--amber);background:rgba(255,179,62,.12)}
+.status.hi{color:var(--signal-hi);background:rgba(255,107,66,.14)}
+.status.bad{color:#ff7a7f;background:rgba(229,72,77,.16)}
+.p-sub{font-size:13px;color:rgba(255,255,255,.55);margin-top:4px}
+.gauge{position:relative;height:8px;border-radius:0;background:rgba(255,255,255,.1);margin-top:18px}
+.gauge .zone{position:absolute;top:0;bottom:0;background:rgba(60,207,126,.35);border-radius:0}
+.gauge .mark{position:absolute;top:-5px;width:4px;height:18px;border-radius:0;background:#fff;transform:translateX(-2px);transition:left .25s}
+.g-scale{display:flex;justify-content:space-between;font-size:11px;color:rgba(255,255,255,.4);margin-top:6px;font-variant-numeric:tabular-nums}
+.fix{margin:0 22px;border:1px solid rgba(197,58,21,.5);background:rgba(197,58,21,.12);border-radius:0;padding:12px 14px}
+.fix .eb-d{color:var(--signal-hi);letter-spacing:.1em}
+.fix p{font-size:14px;font-weight:600;line-height:1.4;margin-top:4px}
+.sec-list{padding:14px 22px 0}
+.sec-list li{list-style:none;display:flex;justify-content:space-between;gap:10px;font-size:13px;padding:7px 0;border-top:1px solid rgba(255,255,255,.08)}
+.sec-list li span:first-child{color:rgba(255,255,255,.75);overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.sec-list li span:last-child{font-variant-numeric:tabular-nums;white-space:nowrap;font-weight:600}
+.dot{display:inline-block;width:7px;height:7px;border-radius:50%;margin-right:6px;vertical-align:1px}
+.p-stats{display:grid;grid-template-columns:1fr 1fr;gap:14px 16px;padding:18px 22px;border-top:1px solid rgba(255,255,255,.08);margin-top:18px}
+.p-stats .l{font-size:12px;color:rgba(255,255,255,.5)}
+.p-stats .v{font-size:14px;font-weight:600;font-variant-numeric:tabular-nums}
+.warn{margin:0 22px 16px;font-size:12.5px;color:#ffb3b5;background:rgba(229,72,77,.12);border-radius:0;padding:10px 12px;line-height:1.45}
+.p-act{display:grid;gap:8px;padding:0 22px 22px}
+.p-act .two{display:grid;grid-template-columns:1fr 1fr;gap:8px}
+.pbtn{display:flex;align-items:center;justify-content:center;gap:8px;font-size:13.5px;font-weight:500;border-radius:0;padding:10px 12px;background:rgba(255,255,255,.1);color:#fff;transition:.15s}
+.pbtn:hover{background:rgba(255,255,255,.16)}
+.pbtn svg{width:15px;height:15px}
+.pbtn.primary{background:var(--signal);font-weight:600}
+.pbtn.primary:hover{background:#ad3212}
+.p-empty{padding:28px 22px;color:rgba(255,255,255,.6);font-size:14px;line-height:1.55}
+.p-empty b{color:#fff;display:block;font-size:16px;margin-bottom:6px}
+.privacy{display:flex;gap:8px;align-items:flex-start;font-size:12px;color:rgba(255,255,255,.45);padding:12px 22px;border-top:1px solid rgba(255,255,255,.08);line-height:1.45}
+.privacy svg{width:14px;height:14px;flex-shrink:0;margin-top:1px;color:var(--green-hi)}
+.toast{position:fixed;left:50%;bottom:28px;transform:translateX(-50%) translateY(20px);background:var(--ink);color:#fff;font-size:13.5px;font-weight:500;padding:10px 16px;border-radius:0;box-shadow:var(--shadow-card);opacity:0;transition:.2s;z-index:80;pointer-events:none}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+.mchip{display:none}
+
+/* ---------- content sections ---------- */
+.sec{padding:104px 0}
+.sec.soft{background:var(--soft)}
+.sec.dark{background:var(--ink);color:#fff}
+.eb{display:inline-flex;align-items:center;gap:8px;font-size:11.2px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.eb::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--signal)}
+.dark .eb{color:#a3a3a3}
+h2.h2{font-size:clamp(26px,3.4vw,44px);font-weight:700;letter-spacing:-.025em;line-height:1.12;color:#262626;margin-top:14px;max-width:820px;text-wrap:balance}
+.dark h2.h2{color:#fff}
+.sub{font-size:17px;color:var(--muted);max-width:640px;margin-top:14px;text-wrap:pretty}
+.dark .sub{color:rgba(255,255,255,.6)}
+.center{text-align:center}
+.center h2.h2,.center .sub{margin-left:auto;margin-right:auto}
+.qgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:16px;margin-top:48px}
+.qcard{background:#fff;border:1px solid rgba(0,0,0,.06);border-radius:0;padding:28px;transition:box-shadow .2s,transform .2s}
+.qcard:hover{box-shadow:var(--shadow-card);transform:translateY(-2px)}
+.qcard .top{display:flex;gap:16px;align-items:flex-start}
+.qicon{width:44px;height:44px;border-radius:0;background:#3f3f46;color:#fff;display:grid;place-items:center;flex-shrink:0}
+.qicon svg{width:20px;height:20px}
+.qcard h3{font-size:18px;font-weight:600;letter-spacing:-.01em;line-height:1.35;padding-top:9px}
+.how{display:flex;align-items:center;gap:6px;font-size:11px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--signal);margin:22px 0 8px}
+.how svg{width:12px;height:12px}
+.qcard p{font-size:15px;color:var(--muted);line-height:1.6}
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:16px;margin-top:48px}
+.stp{background:#fff;border-radius:0;padding:26px;border:1px solid rgba(0,0,0,.05)}
+.stp .n{font-family:var(--mono);font-size:12px;color:var(--muted-2)}
+.stp h3{font-size:17px;font-weight:600;margin-top:28px;letter-spacing:-.01em}
+.stp p{font-size:14.5px;color:var(--muted);margin-top:8px;line-height:1.6}
+.split{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.prose p{font-size:16px;color:var(--muted);line-height:1.7;margin-top:16px}
+.prose p b{color:var(--fg);font-weight:600}
+.formula{margin-top:24px;display:grid;gap:12px}
+.fcard{border:1px solid var(--line);border-radius:0;padding:18px 20px;background:var(--soft-2)}
+.fcard .t{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2)}
+.fcard code{display:block;font-family:var(--mono);font-size:14.5px;color:var(--fg);margin-top:8px}
+.fcard small{display:block;font-size:13px;color:var(--muted-2);margin-top:6px}
+.ranges{border:1px solid rgba(0,0,0,.08);border-radius:0;overflow:hidden;background:#fff;box-shadow:var(--shadow-card)}
+.ranges .hd{padding:20px 24px;border-bottom:1px solid var(--line)}
+.ranges .hd b{font-size:16px;font-weight:600}
+.ranges .hd span{display:block;font-size:13px;color:var(--muted-2);margin-top:2px}
+.rg{display:grid;grid-template-columns:110px 1fr;gap:16px;padding:16px 24px;border-bottom:1px solid var(--soft);align-items:start}
+.rg:last-child{border-bottom:0}
+.rg .v{font-weight:700;font-variant-numeric:tabular-nums;font-size:15px}
+.rg .d b{display:block;font-size:14.5px;font-weight:600}
+.rg .d span{display:block;font-size:13.5px;color:var(--muted);margin-top:2px;line-height:1.5}
+.cmp-wrap{margin-top:48px;border:1px solid rgba(0,0,0,.08);border-radius:0;overflow-x:auto;background:#fff}
+.ctable{width:100%;border-collapse:collapse;min-width:820px;font-size:14px}
+.ctable th,.ctable td{padding:16px 18px;text-align:left;border-bottom:1px solid var(--soft);vertical-align:top}
+.ctable thead th{font-size:12px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:var(--muted-2);background:var(--soft-2)}
+.ctable thead th.us{background:var(--ink);color:#fff}
+.ctable td.us{background:var(--signal-tint);font-weight:600;color:var(--fg)}
+.ctable tbody th{font-weight:600;color:var(--fg);width:22%}
+.ctable td{color:var(--muted)}
+.ctable tr:last-child td,.ctable tr:last-child th{border-bottom:0}
+.y{color:var(--green);font-weight:600}
+.term{background:var(--ink-3);border:1px solid rgba(255,255,255,.1);border-radius:0;font-family:var(--mono);font-size:13px;line-height:1.85;color:rgba(255,255,255,.75);overflow:hidden}
+.term .bar-t{display:flex;gap:6px;padding:12px 16px;border-bottom:1px solid rgba(255,255,255,.08)}
+.term .bar-t i{width:10px;height:10px;border-radius:50%;background:rgba(255,255,255,.15)}
+.term pre{padding:18px 20px;white-space:pre-wrap;font:inherit}
+.term .c{color:rgba(255,255,255,.4)}
+.term .g{color:var(--green-hi)}
+.term .o{color:var(--signal-hi)}
+.mlist{margin-top:28px;display:grid;gap:14px}
+.mlist>div{display:flex;gap:14px}
+.mlist .n{font-family:var(--mono);font-size:12px;color:var(--signal-hi);padding-top:3px;flex-shrink:0}
+.mlist b{display:block;font-size:15px;font-weight:600}
+.mlist span{display:block;font-size:14px;color:rgba(255,255,255,.6);line-height:1.55;margin-top:2px}
+.faq{max-width:860px;margin:48px auto 0}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:20px;padding:22px 0;font-size:17px;font-weight:600;letter-spacing:-.01em}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:22px;font-weight:400;color:var(--muted-2);line-height:1;transition:transform .2s}
+.faq details[open] summary::after{transform:rotate(45deg)}
+.faq details p{font-size:15.5px;color:var(--muted);line-height:1.7;padding:0 40px 22px 0}
+.cta{background:var(--ink);color:#fff;padding:120px 0 96px;overflow:hidden}
+.cta .big{font-size:clamp(56px,11vw,156px);font-weight:800;letter-spacing:-.05em;line-height:.9;text-transform:uppercase}
+.cta .big span{display:block;color:#c53a15;background:linear-gradient(180deg,#e2512a,#9e2c0e);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.term-line{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:32px;font-family:var(--mono);font-size:14px;color:rgba(255,255,255,.6)}
+.term-line .live{width:9px;height:9px;border-radius:50%;background:var(--green-hi);box-shadow:0 0 0 4px rgba(60,207,126,.15);animation:pulse 2s infinite}
+.term-line b{color:#fff;font-weight:500}
+@keyframes pulse{50%{box-shadow:0 0 0 7px rgba(60,207,126,.05)}}
+.cta .acts{display:flex;gap:12px;flex-wrap:wrap;margin-top:28px}
+footer{background:var(--ink);color:#fff;border-top:1px solid rgba(255,255,255,.08);padding:64px 0 32px}
+.fcols{display:grid;grid-template-columns:repeat(4,1fr);gap:32px}
+.fcols h4{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:rgba(255,255,255,.5);display:flex;align-items:center;gap:8px;margin-bottom:16px}
+.fcols h4::before{content:"";width:5px;height:5px;border-radius:50%;background:var(--signal)}
+.fcols a{display:block;font-size:14px;color:rgba(255,255,255,.62);padding:5px 0}
+.fcols a:hover{color:#fff}
+.fbot{display:flex;justify-content:space-between;gap:24px;flex-wrap:wrap;margin-top:56px;padding-top:28px;border-top:1px solid rgba(255,255,255,.08);font-size:13px;color:rgba(255,255,255,.45)}
+.fbot p{max-width:420px;line-height:1.55;margin-top:12px}
+.fbot .tags{display:flex;gap:8px;flex-wrap:wrap;align-items:flex-start}
+.fbot .tags span{border:1px solid rgba(255,255,255,.14);border-radius:0;padding:4px 10px;font-size:12px;color:rgba(255,255,255,.6)}
+
+/* ---------- responsive ---------- */
+@media (max-width:1100px){
+  .checker .grid{grid-template-columns:minmax(0,1fr)}
+  .panel{position:static}
+  .steps{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:900px){
+  .nav,.hdr .btn{display:none}
+  .menu-btn{display:grid}
+  .hero-row{flex-direction:column;gap:16px}
+  .peek{flex:none;width:100%}
+  .hdr.open .nav{display:flex;flex-direction:column;align-items:stretch;position:absolute;top:64px;left:0;right:0;background:var(--ink);padding:12px 16px 20px;border-bottom:1px solid rgba(255,255,255,.08)}
+  .hdr.open .dd-menu{position:static;width:auto;margin-top:6px}
+  .split{grid-template-columns:1fr;gap:40px}
+  .qgrid{grid-template-columns:1fr}
+  .fcols{grid-template-columns:repeat(2,1fr)}
+  .kw-grid{grid-template-columns:1fr 1fr}
+  .kw-grid .fld:nth-child(3){grid-column:1/-1}
+}
+@media (max-width:640px){
+  .wrap{padding:0 16px}
+  .hero{padding:88px 0 72px}
+  .peek{flex-direction:row;align-items:center;justify-content:space-between;padding:10px 12px}
+  .peek-q,.peek-stats{display:none}
+  .card{padding:18px;border-radius:0}
+  .kw-grid{grid-template-columns:1fr}
+  .set-grid{grid-template-columns:1fr}
+  .steps{grid-template-columns:1fr}
+  .tiles{grid-template-columns:1fr 1fr}
+  .tile.big{grid-column:span 2;flex-direction:column;align-items:stretch;gap:10px}
+  .tiles.three{grid-template-columns:repeat(3,1fr);gap:8px}
+  .tiles.three .tile{padding:12px}
+  .tiles.three .v{font-size:18px}
+  .search input{width:100%}
+  .search{flex:1}
+  .bar{display:none}
+  .sec{padding:72px 0}
+  .snippet dl{grid-template-columns:1fr;gap:2px}
+  .snippet dd{margin-bottom:8px}
+  .mchip.show{display:flex;position:fixed;left:16px;right:16px;bottom:16px;z-index:60;background:var(--ink);color:#fff;border-radius:0;padding:10px 12px 10px 18px;align-items:center;justify-content:space-between;gap:10px;box-shadow:var(--shadow-card);font-size:14px}
+  .mchip b{font-variant-numeric:tabular-nums}
+  .faq details p{padding-right:0}
+  .use{opacity:1}
+}
+@media print{
+  .hdr,.hero,.sec,.cta,footer,.toast,.mchip,.toolbar,details.settings,.p-act,.rtabs,.tbl-tools,.use{display:none!important}
+  .checker{padding:0;background:#fff}
+  .checker .grid{margin:0;grid-template-columns:1fr}
+  .panel{position:static;-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .pane{display:block!important;break-inside:avoid;margin-top:16px}
+  .card{box-shadow:none}
+}
+
+/* ---------- latest guides (cards filled from /guides/feed.json) ---------- */
+.hg-head{display:flex;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:40px}
+.hg-all{border:1px solid var(--line-2);background:#fff;color:var(--fg);flex-shrink:0}
+.hg-all:hover{border-color:var(--fg)}
+.hg-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.hg-card{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);transition:.15s}
+.hg-card:hover{box-shadow:var(--shadow-card);transform:translateY(-2px)}
+.hg-card .hg-im{display:block;aspect-ratio:1200/630;background:var(--ink);overflow:hidden}
+.hg-card .hg-im img{display:block;width:100%;height:100%;object-fit:cover}
+.hg-card .hg-bd{display:flex;flex-direction:column;gap:8px;padding:20px 20px 22px;flex:1}
+.hg-cat{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--signal)}
+.hg-card b{font-size:19px;line-height:1.3;letter-spacing:-.01em;color:var(--fg);text-wrap:balance}
+.hg-card p{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.hg-meta{margin-top:auto;padding-top:10px;font-size:13px;color:var(--muted-2)}
+.hg-empty{padding:24px;gap:10px;grid-column:span 3}
+@media (max-width:900px){.hg-grid{grid-template-columns:1fr 1fr}.hg-empty{grid-column:span 2}}
+@media (max-width:640px){.hg-head{flex-direction:column;align-items:flex-start;margin-bottom:28px}.hg-grid{grid-template-columns:1fr}.hg-empty{grid-column:auto}}
+
+
+/* ---------- blog ---------- */
+.nav>a.cur{color:#fff}
+.b-hero{background:var(--ink);color:#fff;padding:104px 0 56px}
+.crumb{display:flex;flex-wrap:wrap;gap:6px;font-size:13px;color:rgba(255,255,255,.5);margin-bottom:22px}
+.crumb a{color:rgba(255,255,255,.72)}.crumb a:hover{color:#fff}
+.crumb span[aria-hidden]{opacity:.5}
+.b-eb{display:inline-flex;align-items:center;gap:8px;font-size:11.2px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:#a3a3a3}
+.b-eb::before{content:"";width:6px;height:6px;border-radius:50%;background:var(--signal-hi)}
+.b-hero h1{font-size:clamp(30px,4.2vw,52px);font-weight:700;line-height:1.06;letter-spacing:-.03em;max-width:920px;margin-top:14px;text-wrap:balance}
+.b-hero .dek{font-size:18px;line-height:1.55;color:rgba(255,255,255,.66);max-width:760px;margin-top:16px;text-wrap:pretty}
+.byline{display:flex;align-items:center;gap:12px;margin-top:28px;font-size:14px;color:rgba(255,255,255,.66);flex-wrap:wrap}
+.byline .av{width:40px;height:40px;flex-shrink:0;background:#2a2a2e;color:#fff;display:grid;place-items:center;font-weight:700;font-size:14px;overflow:hidden}
+.byline .av img{width:100%;height:100%;object-fit:cover}
+.byline b{color:#fff;font-weight:600}
+.byline a:hover b{text-decoration:underline}
+.byline .dot{opacity:.4}
+.byline svg{width:14px;height:14px;vertical-align:-2px;margin-right:4px}
+
+.b-hero-img{background:var(--ink)}
+.b-hero-img figure{max-width:1100px;margin:0 auto;padding:0 32px;transform:translateY(0)}
+.b-hero-img img{display:block;width:100%;height:auto;border:1px solid rgba(255,255,255,.08)}
+.b-hero-img figcaption{font-size:12.5px;color:rgba(255,255,255,.45);padding:10px 0 28px}
+
+.b-body{padding:56px 0 96px}
+.b-grid{display:grid;grid-template-columns:240px minmax(0,1fr) 240px;gap:56px;align-items:start}
+.toc{position:sticky;top:88px;font-size:13.5px}
+.toc h2{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:12px}
+.toc ol{list-style:none;border-left:1px solid var(--line)}
+.toc a{display:block;padding:6px 0 6px 14px;margin-left:-1px;border-left:2px solid transparent;color:var(--muted);line-height:1.35}
+.toc a:hover{color:var(--fg)}
+.toc a.on{color:var(--fg);border-left-color:var(--signal);font-weight:600}
+.toc-m{display:none;border:1px solid var(--line);margin-bottom:28px}
+.toc-m summary{list-style:none;cursor:pointer;padding:14px 16px;font-weight:600;font-size:14px;display:flex;justify-content:space-between}
+.toc-m summary::-webkit-details-marker{display:none}
+.toc-m summary::after{content:"+";color:var(--muted-2)}
+.toc-m[open] summary::after{content:"\2212"}
+.toc-m ol{padding:0 16px 14px 34px;font-size:14px;line-height:1.5}
+.toc-m li{padding:4px 0}
+
+.rail{position:sticky;top:88px;display:flex;flex-direction:column;gap:16px}
+.rail-cta{background:var(--ink);color:#fff;padding:20px}
+.rail-cta b{display:block;font-size:15px;line-height:1.35}
+.rail-cta p{font-size:13px;color:rgba(255,255,255,.6);margin:8px 0 14px;line-height:1.45}
+.rail-cta .btn{width:100%;height:40px}
+.share{border:1px solid var(--line);padding:16px}
+.share h3{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:10px}
+.share .row{display:flex;gap:8px}
+.share a,.share button{width:38px;height:38px;border:1px solid var(--line);display:grid;place-items:center;color:var(--text)}
+.share a:hover,.share button:hover{background:var(--soft)}
+.share svg{width:16px;height:16px}
+
+.art{max-width:720px;font-size:18px;line-height:1.72;color:var(--text)}
+.art>*+*{margin-top:22px}
+.art h2{font-size:clamp(24px,2.6vw,32px);line-height:1.18;letter-spacing:-.02em;color:var(--fg);font-weight:700;margin-top:56px;scroll-margin-top:88px;text-wrap:balance}
+.art h3{font-size:21px;line-height:1.3;letter-spacing:-.01em;color:var(--fg);font-weight:700;margin-top:36px;scroll-margin-top:88px}
+.art h4{font-size:17px;color:var(--fg);font-weight:700;margin-top:28px}
+.art h2+*,.art h3+*,.art h4+*{margin-top:12px}
+.art a{color:var(--signal);text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:3px}
+.art a:hover{color:#ad3212}
+.art strong{color:var(--fg)}
+.art ul,.art ol{padding-left:26px}
+.art li+li{margin-top:8px}
+.art li::marker{color:var(--muted-2)}
+.art blockquote{border-left:3px solid var(--signal);padding:4px 0 4px 20px;color:var(--fg);font-size:19px}
+.art blockquote cite{display:block;font-size:14px;font-style:normal;color:var(--muted-2);margin-top:8px}
+.art code{font-family:var(--mono);font-size:.86em;background:var(--soft);padding:2px 6px}
+.art pre{font-family:var(--mono);font-size:14px;line-height:1.6;background:var(--ink);color:#e5e5e5;padding:18px 20px;overflow-x:auto}
+.art pre code{background:none;padding:0;color:inherit}
+.art figure img{display:block;width:100%;height:auto;border:1px solid var(--line)}
+.art figcaption{font-size:13.5px;color:var(--muted-2);margin-top:10px;line-height:1.5}
+.art hr{border:0;border-top:1px solid var(--line);margin:48px 0}
+.art sup a{text-decoration:none;font-size:12px;font-weight:600;padding:0 2px}
+.tbl-wrap{overflow-x:auto;border:1px solid var(--line)}
+.art table{width:100%;border-collapse:collapse;font-size:15px;line-height:1.5}
+.art th{background:var(--soft);text-align:left;font-weight:600;color:var(--fg);padding:12px 14px;border-bottom:1px solid var(--line);white-space:nowrap}
+.art td{padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+.art tr:last-child td{border-bottom:0}
+.answer{border:1px solid var(--line);border-left:3px solid var(--signal);background:var(--soft-2);padding:18px 20px;font-size:17px}
+.answer b:first-child{display:block;font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:6px}
+.takeaways{background:var(--soft);padding:22px 24px}
+.takeaways h2{font-size:13px!important;letter-spacing:.14em;text-transform:uppercase;margin:0!important;color:var(--muted)}
+.takeaways ul{margin-top:12px;font-size:16.5px}
+.note{border:1px solid var(--line);padding:16px 18px;font-size:16px}
+.note.tip{border-color:rgba(31,157,85,.35);background:rgba(31,157,85,.05)}
+.note.warn{border-color:rgba(255,179,62,.6);background:rgba(255,179,62,.08)}
+.note b:first-child{color:var(--fg)}
+.spa{border:1px solid var(--line-2);background:#fff;box-shadow:var(--shadow-card);padding:24px;font-size:15px;line-height:1.5}
+.spa .spa-h{display:flex;justify-content:space-between;align-items:baseline;gap:12px;margin-bottom:14px}
+.spa .spa-h b{font-size:16px;color:var(--fg)}
+.spa .spa-h span{font-size:12px;color:var(--muted-2);text-transform:uppercase;letter-spacing:.12em}
+.spa label{display:block;font-size:13px;font-weight:600;color:var(--muted);margin-bottom:6px}
+.spa input,.spa select,.spa textarea{width:100%;border:1px solid var(--line-2);padding:10px 12px;font-size:15px;background:#fff}
+.spa input:focus,.spa select:focus,.spa textarea:focus{outline:2px solid var(--signal-ring);outline-offset:0;border-color:var(--signal)}
+.spa .out{background:var(--ink);color:#fff;padding:16px 18px;margin-top:14px;font-family:var(--mono);font-size:14px}
+.cta-in{display:flex;align-items:center;justify-content:space-between;gap:20px;background:var(--ink);color:#fff;padding:22px 24px;font-size:16px;line-height:1.45}
+.cta-in b{display:block;font-size:17px}
+.cta-in span{color:rgba(255,255,255,.62);font-size:14.5px}
+.art .cta-in a.btn{color:#fff;text-decoration:none;flex-shrink:0}
+
+.b-faq{margin-top:64px}
+.b-faq h2{margin-bottom:8px}
+.b-faq .faq{margin:0;max-width:none}
+.b-faq .faq summary{font-size:17px}
+.b-faq .faq .a{padding:0 0 22px;font-size:16.5px;color:var(--text)}
+.sources{margin-top:56px;padding-top:28px;border-top:1px solid var(--line)}
+.sources h2{font-size:13px!important;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)!important;margin:0 0 14px!important}
+.sources ol{font-size:14.5px;line-height:1.55;color:var(--muted);padding-left:22px}
+.sources li+li{margin-top:8px}
+.sources a{word-break:break-word}
+.cite{margin-top:40px;border:1px dashed var(--line-2);padding:18px 20px;font-size:14.5px}
+.cite b{display:block;font-size:15px;color:var(--fg);margin-bottom:6px}
+.cite code{display:block;font-family:var(--mono);font-size:12.5px;background:var(--soft);padding:10px 12px;margin:10px 0;white-space:pre-wrap;word-break:break-all;color:var(--text)}
+.cite button{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;border:1px solid var(--line-2);padding:7px 12px;background:#fff}
+.cite button svg{width:14px;height:14px}
+.author{margin-top:56px;display:grid;grid-template-columns:72px 1fr;gap:20px;padding:24px;background:var(--soft)}
+.author .av{width:72px;height:72px;background:var(--ink);color:#fff;display:grid;place-items:center;font-size:22px;font-weight:700;overflow:hidden}
+.author .av img{width:100%;height:100%;object-fit:cover}
+.author small{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2)}
+.author h2{font-size:20px!important;margin:4px 0 2px!important;letter-spacing:-.01em}
+.author .role{font-size:14px;color:var(--muted)}
+.author p{font-size:15.5px;line-height:1.6;margin-top:10px;color:var(--text)}
+.author .links{display:flex;gap:14px;margin-top:12px;font-size:14px;font-weight:600}
+.author .links a{color:var(--fg);text-decoration:none}
+.author .links a:hover{color:var(--signal)}
+.rel{background:var(--soft);padding:72px 0}
+.rel h2{font-size:28px;font-weight:700;letter-spacing:-.02em;margin-bottom:24px}
+
+.cards{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
+.gcard{background:#fff;border:1px solid var(--line);display:flex;flex-direction:column;transition:.15s}
+.gcard:hover{border-color:var(--line-2);box-shadow:var(--shadow-card);transform:translateY(-2px)}
+.gcard .im{aspect-ratio:1200/630;background:var(--ink);overflow:hidden;position:relative}
+.gcard .im img{width:100%;height:100%;object-fit:cover;display:block}
+.gcard .im .ph{position:absolute;inset:0;display:flex;align-items:flex-end;padding:18px;color:rgba(255,255,255,.9);font-weight:700;font-size:20px;line-height:1.15;letter-spacing:-.02em;background:linear-gradient(135deg,#141416 0%,#26262b 100%)}
+.gcard .im .ph::before{content:"";position:absolute;right:18px;top:18px;width:46px;height:34px;background:linear-gradient(90deg,#fff 0 22%,transparent 22% 39%,#fff 39% 61%,transparent 61% 78%,var(--signal-hi) 78%);opacity:.9;clip-path:polygon(0 45%,22% 45%,22% 100%,0 100%,0 45%,39% 23%,61% 23%,61% 100%,39% 100%,39% 23%,78% 0,100% 0,100% 100%,78% 100%)}
+.gcard .bd{padding:20px 20px 22px;display:flex;flex-direction:column;gap:8px;flex:1}
+.gcard .cat{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--signal)}
+.gcard h3{font-size:19px;line-height:1.3;letter-spacing:-.01em;font-weight:700;color:var(--fg);text-wrap:balance}
+.gcard p{font-size:14.5px;line-height:1.5;color:var(--muted)}
+.gcard .meta{margin-top:auto;padding-top:10px;font-size:13px;color:var(--muted-2);display:flex;gap:8px}
+.feat{display:grid;grid-template-columns:minmax(0,1.25fr) minmax(0,1fr);border:1px solid var(--line);background:#fff;margin-bottom:40px;transition:.15s}
+.feat:hover{box-shadow:var(--shadow-card)}
+.feat .im{aspect-ratio:auto;min-height:340px}
+.feat .bd{padding:40px;justify-content:center}
+.feat h3{font-size:clamp(24px,2.6vw,34px);line-height:1.15}
+.feat p{font-size:16px}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 32px}
+.chips button{height:36px;padding:0 14px;border:1px solid var(--line-2);font-size:13.5px;font-weight:600;color:var(--muted);background:#fff}
+.chips button:hover{color:var(--fg)}
+.chips button.on{background:var(--ink);border-color:var(--ink);color:#fff}
+.empty{border:1px dashed var(--line-2);padding:48px;text-align:center;color:var(--muted)}
+.empty b{display:block;color:var(--fg);font-size:18px;margin-bottom:6px}
+.tools-band{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px;margin-top:64px}
+.tools-band a{display:flex;flex-direction:column;gap:6px;padding:24px;background:var(--ink);color:#fff}
+.tools-band a:hover{background:#1f1f23}
+.tools-band b{font-size:18px}
+.tools-band span{font-size:14px;color:rgba(255,255,255,.6)}
+.tools-band i{font-style:normal;color:var(--signal-hi);font-weight:600;font-size:14px;margin-top:6px}
+.prog{position:fixed;top:64px;left:0;height:3px;background:var(--signal);width:0;z-index:51;transition:width .1s linear}
+.a-hero{display:flex;gap:28px;align-items:center}
+.a-hero .av{width:112px;height:112px;flex-shrink:0;background:#2a2a2e;display:grid;place-items:center;font-size:34px;font-weight:700;overflow:hidden}
+.a-hero .av img{width:100%;height:100%;object-fit:cover}
+.a-facts{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,1fr);gap:48px}
+.a-facts .art{max-width:none}
+.a-side{border:1px solid var(--line);padding:22px;font-size:14.5px}
+.a-side h3{font-size:11px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--muted-2);margin-bottom:10px}
+.a-side ul{list-style:none}
+.a-side li{padding:6px 0;border-bottom:1px solid var(--line-2)}
+.a-side li:last-child{border:0}
+@media (max-width:1180px){.b-grid{grid-template-columns:minmax(0,1fr) 240px;gap:48px}.toc{display:none}.toc-m{display:block}}
+@media (max-width:900px){.b-grid{grid-template-columns:minmax(0,1fr)}.rail{position:static;display:none}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}.feat{grid-template-columns:1fr}.feat .im{min-height:220px}.a-facts{grid-template-columns:1fr}}
+@media (max-width:640px){.b-hero{padding:88px 0 40px}.b-hero .dek{font-size:16.5px}.b-hero-img figure{padding:0 16px}.art{font-size:17px}.cards{grid-template-columns:1fr}.feat .bd{padding:24px}.cta-in{flex-direction:column;align-items:flex-start}.author{grid-template-columns:1fr}.tools-band{grid-template-columns:1fr}.a-hero{flex-direction:column;align-items:flex-start}.spa{padding:18px}}
+@media print{.hdr,.rail,.toc,.toc-m,.prog,.rel,footer,.cite,.cta-in{display:none!important}}
+
+
+</style>
+</head>
+<body>
+
+<header class="hdr" id="hdr">
+  <div class="wrap">
+    <a href="/" class="logo" aria-label="Keyword Density Checker home">
+      <svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="13" width="5.5" height="10" rx="1.6" fill="#fff"/><rect x="9.5" y="7.5" width="5.5" height="15.5" rx="1.6" fill="#fff"/><rect x="18" y="2" width="5.5" height="21" rx="1.6" fill="#ff6b42"/><circle cx="28.5" cy="5" r="2.6" fill="#fff"/></svg>
+      Keyword Density Checker
+    </a>
+    <nav class="nav" id="nav" aria-label="Main">
+      <a href="/#checker">Checker</a>
+      <div class="dd" id="dd">
+        <button type="button" aria-expanded="false" aria-haspopup="true">Tools <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="m6 9 6 6 6-6"/></svg></button>
+        <div class="dd-menu" role="menu">
+          <a href="/#checker" data-goto="keywords" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2 2 7l10 5 10-5-10-5Z"/><path d="m2 17 10 5 10-5"/><path d="m2 12 10 5 10-5"/></svg></span><span><b>Phrase density</b><span>1, 2, 3 and 4-word phrases with counts</span></span></a>
+          <a href="/#checker" data-goto="placement" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><circle cx="12" cy="12" r="1.5"/></svg></span><span><b>Keyword placement audit</b><span>Title, meta, H1, slug, alt text and more</span></span></a>
+          <a href="/#checker" data-goto="distribution" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 16v-3"/><path d="M11 16V8"/><path d="M15 16v-5"/><path d="M19 16V6"/></svg></span><span><b>Distribution map</b><span>Where your keyword clusters, by section</span></span></a>
+          <a href="/#checker" data-goto="readability" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M2 4h7a3 3 0 0 1 3 3v13a2 2 0 0 0-2-2H2z"/><path d="M22 4h-7a3 3 0 0 0-3 3v13a2 2 0 0 1 2-2h8z"/></svg></span><span><b>Word counter &amp; readability</b><span>Words, sentences, reading time, Flesch score</span></span></a>
+          <a href="/#checker" data-goto="compare" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M16 3h5v5"/><path d="M8 21H3v-5"/><path d="M21 3l-7 7"/><path d="M3 21l7-7"/></svg></span><span><b>Competitor compare</b><span>Your density next to a ranking page's</span></span></a>
+          <a href="/internal-link-checker/" role="menuitem"><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></span><span><b>Internal link checker</b><span>Every internal and external link, with its anchor text</span></span></a>
+        </div>
+      </div>
+      <a href="/guides/" class="cur">Guides</a>
+      <a href="/#how">How it works</a>
+      <a href="/#ideal">Ideal density</a>
+      <a href="/#method">Method</a>
+      <a href="/#faq">FAQ</a>
+    </nav>
+    <a href="/#checker" class="btn btn-signal btn-sm">Check your text <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+    <button class="menu-btn" id="menuBtn" type="button" aria-label="Open main menu"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
+  </div>
+</header>
+
+<main id="top">
+<div class="prog" id="prog" aria-hidden="true"></div>
+<section class="b-hero">
+  <div class="wrap">
+    <nav class="crumb" aria-label="Breadcrumb"><a href="/">Keyword Density Checker</a><span aria-hidden="true">/</span><a href="/guides/">Guides</a><span aria-hidden="true">/</span><span>Keyword stuffing</span></nav>
+    <span class="b-eb">Keyword stuffing</span>
+    <h1>Keyword Stuffing: What It Is, What It Looks Like and How to Fix It</h1>
+    <p class="dek">Google&#x27;s own definition, before-and-after rewrites of every common form, what the spam policies and manual actions say, and a step-by-step way to check and fix your own page.</p>
+    <div class="byline"><a href="/guides/author/vijay-srinivassan/" style="display:flex;align-items:center;gap:12px"><span class="av">VS</span><span><b>Vijay Srinivassan</b><br>AEO Strategist, Maximus Labs</span></a>
+      <span class="dot">·</span><span>30 Nov 2026</span><span class="dot">·</span><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>15 min read</span></div>
+  </div>
+</section>
+<div class="b-hero-img"><figure><img src="/guides/keyword-stuffing/keyword-stuffing-definition.png" alt="Keyword stuffing definition card quoting Google&#x27;s spam policies: filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results" width="1200" height="630" fetchpriority="high"><figcaption>Google&#x27;s definition of keyword stuffing, from its spam policies for web search.</figcaption></figure></div>
+<section class="b-body">
+  <div class="wrap b-grid">
+    <nav class="toc" aria-label="On this page"><h2>On this page</h2><ol><li><a href="#what-is-keyword-stuffing">What is keyword stuffing?</a></li><li><a href="#keyword-stuffing-examples">What does keyword stuffing look like?</a></li><li><a href="#why-keyword-stuffing-is-bad">Why is keyword stuffing bad for SEO?</a></li><li><a href="#how-to-check-for-keyword-stuffing">How do you check a page for keyword stuffing?</a></li><li><a href="#how-to-avoid-keyword-stuffing">How do you avoid keyword stuffing?</a></li><li><a href="#how-to-fix-keyword-stuffing">How do you fix a page that is already stuffed?</a></li><li><a href="#faq">FAQs</a></li></ol></nav>
+    <div>
+      <details class="toc-m"><summary>On this page</summary><ol><li><a href="#what-is-keyword-stuffing">What is keyword stuffing?</a></li><li><a href="#keyword-stuffing-examples">What does keyword stuffing look like?</a></li><li><a href="#why-keyword-stuffing-is-bad">Why is keyword stuffing bad for SEO?</a></li><li><a href="#how-to-check-for-keyword-stuffing">How do you check a page for keyword stuffing?</a></li><li><a href="#how-to-avoid-keyword-stuffing">How do you avoid keyword stuffing?</a></li><li><a href="#how-to-fix-keyword-stuffing">How do you fix a page that is already stuffed?</a></li><li><a href="#faq">FAQs</a></li></ol></details>
+      <article class="art">
+<div class="takeaways"><h2 id="key-takeaways">Key takeaways</h2><ul><li>Google defines keyword stuffing as filling a page with keywords or numbers to manipulate rankings, and lists it in its spam policies.</li><li>It looks like repeated phrases, lists of towns or phone numbers, crammed titles and alt text, identical link anchors, and hidden text.</li><li>Google says violating sites may rank lower or not appear at all, but it publishes no number of uses that counts as stuffing.</li><li>Check a page by reading it aloud, then measuring density and where the keyword bunches up. Look for hidden text by hand.</li><li>Fix it in three steps: cut repeats, swap needed mentions for variations, and rewrite keyword-only sentences into useful ones.</li></ul></div>
+<p>A writer hands in a 1,500-word service page. The client sends it back with one note: "Can we get the keyword in a few more times?" So the phrase goes into every subheading, the last sentence of every paragraph and the alt text of every photo. The page now names its topic loudly, and it reads like a ransom note made of the same four words.</p>
+<p>That is keyword stuffing, and it usually happens in small, well-meant edits rather than one cynical decision. This guide shows what it looks like (with before-and-after rewrites you can copy), what Google's own documentation says about it, how to check your own page, and how to fix one that has already gone too far. If you want the counting side first, start with <a href="/guides/what-is-keyword-density-in-seo/">what keyword density measures and how it is calculated</a>.</p>
+
+<h2 id="what-is-keyword-stuffing">What is keyword stuffing?</h2>
+<div class="answer"><b>Short answer</b>Keyword stuffing is loading a page with a keyword, or with lists of words and numbers, to try to rank for it. Google's spam policies name it as spam. It also makes the page harder to read, which costs you the readers the keyword was meant to bring.</div>
+
+<h3 id="google-s-own-definition">Google's own definition</h3>
+<p>Google defines the term in its spam policies for web search:</p>
+<blockquote>"Keyword stuffing refers to the practice of filling a web page with keywords or numbers in an attempt to manipulate rankings in Google Search results."<cite>Google Search Central, Spam policies for Google web search<sup><a href="#src-1">1</a></sup></cite></blockquote>
+<p>The same section adds that these keywords often appear in a list or group, unnaturally, or out of context.<sup><a href="#src-1">1</a></sup> Two words in that definition carry the weight. "Numbers" means stuffing is not only about repeated phrases: blocks of phone numbers or zip codes count too. "Attempt" means the test is intent and effect, not a fixed count. Google gives no number of uses that turns normal writing into spam.</p>
+
+<h3 id="keyword-stuffing-vs-using-a-keyword-naturally">Keyword stuffing vs using a keyword naturally</h3>
+<p>Using your keyword is not the problem. A page about dog grooming in Austin should say "dog grooming in Austin", ideally in the title, the main heading and the opening lines. The line is crossed when the phrase appears because it is the keyword, not because the sentence needs it.</p>
+<div class="tbl-wrap"><table>
+  <thead><tr><th>Natural use</th><th>Stuffing</th></tr></thead>
+  <tbody>
+    <tr><td>The keyword appears where a reader expects the topic named: title, H1, opening, a heading or two</td><td>The keyword appears in every heading, every paragraph and every image</td></tr>
+    <tr><td>Later mentions use pronouns, synonyms and more specific terms</td><td>The exact phrase is repeated where "it" or "our groomers" would read better</td></tr>
+    <tr><td>Lists exist because the reader needs them (opening hours, a price table)</td><td>Lists exist to match searches (every nearby town, every phone number)</td></tr>
+    <tr><td>All text is visible to the reader</td><td>Some text is there only for crawlers (hidden, off-screen, in alt text)</td></tr>
+  </tbody>
+</table></div>
+<p>The quickest test I know is to ask whether a sentence would survive if search engines did not exist. If it would not, it is there for the wrong reader.</p>
+
+<h2 id="keyword-stuffing-examples">What does keyword stuffing look like?</h2>
+<div class="answer"><b>Short answer</b>It shows up as the same phrase repeated sentence after sentence, blocks of city names or phone numbers, crammed titles and alt text, link anchors that all say the same thing, and words hidden from readers. Each visible example below comes with a rewrite.</div>
+<p>All the examples use an invented local business, a dog groomer in Austin, so you can compare the versions side by side. The patterns are the ones Google lists in its spam policies and in the manual actions guidance in Search Console.<sup><a href="#src-1">1</a></sup><sup><a href="#src-3">3</a></sup></p>
+
+<h3 id="repeated-phrases-in-body-copy">Repeated phrases in body copy</h3>
+<p><strong>Before:</strong> "Looking for dog grooming in Austin? Our dog grooming in Austin team offers the best dog grooming in Austin for every breed. Book dog grooming in Austin online, because cheap dog grooming in Austin is what we do best."</p>
+<p><strong>After:</strong> "Looking for dog grooming in Austin? Our groomers handle every breed, from a bath and nail trim to a full hand-scissored cut. Book online and ask for the same groomer as last time if your dog has a favourite."</p>
+<p>Both versions are 39 words. The first uses the 4-word phrase 5 times: 5 ÷ 39 × 100 = 12.8% by uses ÷ total words, or 51.3% by word share, because more than half of all the words belong to the keyword. The rewrite uses it once (2.6%) and tells the reader three things the first version never did. Very short passages always give high percentages, so judge a full page, not one paragraph, by the numbers.</p>
+<figure><img src="/guides/keyword-stuffing/before-after-rewrite.png" alt="Before and after rewrite of a 39-word paragraph: the stuffed version uses dog grooming in Austin 5 times for 12.8% density, the rewrite uses it once for 2.6% and adds services and booking details" width="1200" height="675" loading="lazy"><figcaption>Same length, same keyword. The rewrite names the topic once and spends the other words on what the reader came for.</figcaption></figure>
+
+<h3 id="lists-of-cities-zip-codes-or-phone-numbers">Lists of cities, zip codes or phone numbers</h3>
+<p>Google names two list patterns directly: "Lists of phone numbers without substantial added value" and blocks of text listing the cities and regions a page is trying to rank for.<sup><a href="#src-1">1</a></sup></p>
+<p><strong>Before:</strong> "We serve Austin, Round Rock, Cedar Park, Pflugerville, Georgetown, Leander, Hutto, Kyle, Buda, Lakeway, Manor, 78701, 78702, 78703, 78704, 78705."</p>
+<p><strong>After:</strong> "We groom at our shop in Austin. If you live outside the city, our service area page lists each town we cover and what a mobile visit costs there."</p>
+<p>A real service area is useful information. The fix is to give each area something a reader can use (a page with prices, drive times or availability) rather than a comma-separated dump at the bottom of every page.</p>
+
+<h3 id="overloaded-title-tags-meta-descriptions-and-urls">Overloaded title tags, meta descriptions and URLs</h3>
+<p><strong>Before (title tag):</strong> "Dog Grooming Austin | Austin Dog Grooming | Best Dog Groomer Austin TX | Cheap Dog Grooming"</p>
+<p><strong>After:</strong> "Dog Grooming in Austin, TX: Baths, Cuts and Nail Trims | [Shop name]"</p>
+<p>The same habit shows up in URLs such as <code>/dog-grooming-austin-best-dog-groomer-austin-tx/</code> and in meta descriptions that repeat the phrase three times in two lines. One clear mention in each place does the job. The rest crowds out the words that persuade someone to click.</p>
+
+<h3 id="stuffed-image-alt-text">Stuffed image alt text</h3>
+<p>Google's manual actions guidance tells site owners to check title tags and alt text for strings of repeated words.<sup><a href="#src-3">3</a></sup> Alt text exists to describe an image to people who cannot see it, so a keyword list fails the very readers it is for.</p>
+<p><strong>Before:</strong> <code>alt="dog grooming austin dog groomer austin best dog grooming austin"</code></p>
+<p><strong>After:</strong> <code>alt="Groomer drying a golden retriever after a bath"</code></p>
+
+<h3 id="stuffed-anchor-text-in-links">Stuffed anchor text in links</h3>
+<p>When every internal link on a site says "dog grooming Austin", the anchors stop telling readers where each link goes. Google's link spam examples include links with optimised anchor text in articles, guest posts or press releases distributed on other sites, and keyword-rich links embedded in widgets.<sup><a href="#src-1">1</a></sup> On your own site, the better habit is simply descriptive anchors: "our grooming prices", "book a nail trim", "what to bring to the first visit". The free <a href="/internal-link-checker/">Internal Link Checker</a> lists every link on a page with its anchor text, which makes a run of identical anchors easy to spot.</p>
+
+<h3 id="hidden-text-matching-colours-zero-font-size-off-screen-text">Hidden text: matching colours, zero font size, off-screen text</h3>
+<p>Hidden text is the version readers never see. Google's spam policies list these examples of hidden text or link abuse:<sup><a href="#src-1">1</a></sup></p>
+<ul>
+  <li>Using white text on a white background</li>
+  <li>Hiding text behind an image</li>
+  <li>Using CSS to position text off-screen</li>
+  <li>Setting the font size or opacity to 0</li>
+  <li>Hiding a link by only linking one small character</li>
+</ul>
+<p>The same page is clear that normal design patterns are fine: accordions, tabs, sliders, tooltips and text meant only for screen readers do not violate the policies.<sup><a href="#src-1">1</a></sup> A collapsed FAQ is not hidden text. A block of keywords in white on white is.</p>
+<figure><img src="/guides/keyword-stuffing/types-of-keyword-stuffing.png" alt="Diagram of the types of keyword stuffing split into visible forms (repeated phrases, lists of cities or phone numbers, crammed titles and meta, stuffed alt text, repeated anchor text) and hidden forms (white on white text, text behind an image, off-screen CSS, zero font size or opacity)" width="1200" height="675" loading="lazy"><figcaption>Visible stuffing annoys readers. Hidden stuffing is written for crawlers only. Google's spam policies cover both.</figcaption></figure>
+
+<h2 id="why-keyword-stuffing-is-bad">Why is keyword stuffing bad for SEO?</h2>
+<div class="answer"><b>Short answer</b>Google's spam policies say sites that break them may rank lower or not appear in results at all, and human review can lead to a manual action. Readers also leave pages that sound robotic, which costs the clicks and sales the keyword was meant to bring.</div>
+
+<h3 id="what-google-s-spam-policies-and-manual-actions-say">What Google's spam policies and manual actions say</h3>
+<p>Google states the consequence plainly: "Sites that violate our policies may rank lower in results or not appear in results at all."<sup><a href="#src-1">1</a></sup> It detects violations through automated systems and, as needed, human review that can result in a manual action.<sup><a href="#src-1">1</a></sup></p>
+<p>A manual action is issued when a human reviewer at Google has determined that pages on a site do not comply with the spam policies. Google's Search Console help says most manual actions lead to pages or sites being ranked lower or omitted from results, and that owners are notified in the Manual actions report and the Search Console message center.<sup><a href="#src-3">3</a></sup> There is a manual action type named "Hidden text and/or keyword stuffing".<sup><a href="#src-3">3</a></sup></p>
+<p>Notice what Google does not say. It does not publish a density, a number of repeats or a percentage that triggers anything. Any article that quotes a "safe" Google limit is quoting someone else's rule of thumb.</p>
+
+<h3 id="the-reader-cost-trust-and-conversions">The reader cost: trust and conversions</h3>
+<p>Google's SEO Starter Guide puts the human side in one line: "Excessively repeating the same words over and over (even in variations) is tiring for users".<sup><a href="#src-2">2</a></sup> That is the cost most stuffed pages pay first. A reader who stumbles over the same phrase three times in a paragraph starts to wonder who the page is really for. On a service or product page, that doubt lands right where you need them to trust you enough to book or buy.</p>
+<p>I might be overstating it, but I think the reader cost is the bigger one for most sites today. Few pages ever get a manual action. Many pages quietly lose the visitors they do get.</p>
+
+<h3 id="is-keyword-stuffing-still-a-thing">Is keyword stuffing still a thing?</h3>
+<p>Yes, though it looks different now. The crude version, a paragraph of keywords in the footer, is rarer. The common version today is softer: a client brief that asks for the keyword "in every H2", a template that repeats the city name in every block, or an AI-drafted article that reuses the same phrase in every section because the prompt mentioned it. Google's Starter Guide also notes that its language matching systems can understand how a page relates to many queries even without the exact terms,<sup><a href="#src-2">2</a></sup> so the repetition buys nothing it was meant to buy.</p>
+
+<h2 id="how-to-check-for-keyword-stuffing">How do you check a page for keyword stuffing?</h2>
+<div class="answer"><b>Short answer</b>Read the page out loud first: repeats you stumble over are the problem. Then measure how often the keyword appears and where it bunches up, so you know exactly what to cut. Check titles, alt text and the page code by hand for anything readers cannot see.</div>
+
+<h3 id="the-read-aloud-test">The read-aloud test</h3>
+<p>Read the draft aloud, or have your computer read it to you. Mark every place where the keyword makes you slow down or sounds like a label rather than a phrase a person would say. Editors have used this test on clumsy prose for a long time, and it works just as well on keyword repetition, because the ear catches what the eye skims past.</p>
+
+<h3 id="measure-it-density-uses-to-cut-and-distribution">Measure it: density, uses to cut and distribution</h3>
+<p>After the read-aloud pass, put numbers on it. You can <a href="/#checker">check your draft's keyword density</a> by pasting it in and adding the phrase as a target keyword. Here is the check in Keyword Density Checker, the free tool on this site:</p>
+<ol>
+  <li><strong>Paste the draft or fetch the URL.</strong> Pasted text is analysed in your browser and never uploaded.</li>
+  <li><strong>Add the keyword as a target and set your range.</strong> The tool shows the density and the exact number of uses to add or cut to land inside it. Its default bands label anything above 3% "Stuffing risk"; that band is the tool's rule of thumb, not a Google limit.</li>
+  <li><strong>Open the highlight view and the distribution map.</strong> The distribution map shows where the keyword appears from start to end and the density per section, so you can see whether three paragraphs carry most of the repeats.</li>
+  <li><strong>Check the placements.</strong> The title, meta description, URL slug and alt text checks need the full page HTML or a fetched URL. On plain pasted text they show "-" because those parts are not in the text.</li>
+</ol>
+
+<h3 id="what-a-density-number-can-and-cannot-tell-you">What a density number can and cannot tell you</h3>
+<p>A density number tells you how much you repeated a phrase. It cannot tell you whether the repeats read badly, and it cannot see hidden text: a checker reads the words on the page, not how CSS displays them. For hidden text, follow Google's own manual steps: select all the text on the page (Ctrl + A or Command + A) to reveal text coloured like the background, and look for text hidden with CSS styling or positioning.<sup><a href="#src-3">3</a></sup> Search Console's URL Inspection tool shows what Google's crawler sees, so you can compare it with what a visitor sees.<sup><a href="#src-3">3</a></sup></p>
+<p>A high number is a reason to reread a section, not proof of spam. A low number does not clear a page that hides keyword blocks in its code.</p>
+
+<div class="cta-in"><div><b>Check your own draft</b><span>Paste a draft or a URL. See density for every phrase, how many uses to add or cut, and whether the keyword is in the title, H1 and opening. Free, no sign-up.</span></div><a class="btn btn-signal" href="/#checker">Open the checker <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></div>
+
+<h2 id="how-to-avoid-keyword-stuffing">How do you avoid keyword stuffing?</h2>
+<div class="answer"><b>Short answer</b>Use the main keyword in the few places that matter, such as the title, H1, URL and opening paragraph, then write the rest for the reader with synonyms, related terms and specific details. Keep each page focused on a small set of keywords.</div>
+
+<h3 id="write-for-the-reader-first-then-check-the-keyword">Write for the reader first, then check the keyword</h3>
+<p>Write the draft as if the keyword did not exist. Answer the question the searcher typed, in the order they would ask it. Then check the keyword afterwards with a <a href="/">free keyword density checker</a>. Writers who chase a count while drafting end up bending sentences around it; writers who check after drafting usually find they named the topic enough without trying.</p>
+
+<h3 id="use-variations-related-terms-and-specifics">Use variations, related terms and specifics</h3>
+<p>The second mention of "dog grooming in Austin" can be "our groomers", "a full groom", "a bath and trim" or simply "it". Specific details do more work than repeats: breed names, service names and what happens at the appointment tell a reader, and a search engine, far more about the page than the phrase ever could. Some tools sell these related terms as "LSI keywords"; <a href="/guides/lsi-keywords/">what LSI keywords really are</a> explains why the label is misleading.</p>
+
+<h3 id="place-the-main-keyword-in-the-spots-that-count">Place the main keyword in the spots that count</h3>
+<p>Placement beats repetition. One mention each in the title tag, H1, URL slug, meta description and first paragraph does more than ten mentions scattered through the body. The full list, with examples for each spot, is in the guide to <a href="/guides/keyword-placement/">where to place keywords on a page</a>.</p>
+
+<h3 id="keep-each-page-focused">Keep each page focused</h3>
+<p>Stuffing often starts when one page is asked to rank for too many phrases, so every variation gets forced in. Give each page one main keyword and a handful of close variations. If a phrase needs its own section to make sense, it may need its own page. The guide on <a href="/guides/how-many-keywords-per-page/">how many keywords one page can target</a> covers how to split them.</p>
+
+<h3 id="vary-your-link-anchor-text">Vary your link anchor text</h3>
+<p>Describe the page you are linking to in words that fit the sentence. "See our prices" and "book a first visit" tell readers more than a fifth identical keyword anchor.</p>
+
+<h2 id="how-to-fix-keyword-stuffing">How do you fix a page that is already stuffed?</h2>
+<div class="answer"><b>Short answer</b>Cut repeats down to the uses that read naturally, swap the rest for variations or pronouns, and delete lists or hidden text that add nothing for the reader. Then recheck the page. If Google has issued a manual action, fix every affected page before you request a review in Search Console.</div>
+
+<h3 id="cut-swap-or-rewrite-a-three-step-edit">Cut, swap or rewrite: a three-step edit</h3>
+<ol>
+  <li><strong>Cut.</strong> Keep the keyword in the title, H1, slug, meta description and opening paragraph. Delete it from sentences that still make sense without it.</li>
+  <li><strong>Swap.</strong> Where a mention is needed but repetitive, use a pronoun, a shorter form or a more specific term.</li>
+  <li><strong>Rewrite.</strong> Where a sentence existed only to hold the keyword, replace it with something the reader can use: a price, a step, an example or an answer.</li>
+</ol>
+<figure><img src="/guides/keyword-stuffing/fix-a-stuffed-page.png" alt="Three-step fix for a keyword-stuffed page: cut repeats that add nothing, swap needed mentions for pronouns or specific terms, rewrite keyword-only sentences into useful information, then recheck density and placement" width="1200" height="675" loading="lazy"><figcaption>Work through the page in this order. Most stuffed pages need more cutting than rewriting.</figcaption></figure>
+
+<h3 id="remove-keyword-lists-and-hidden-text">Remove keyword lists and hidden text</h3>
+<p>Delete footer blocks of towns, zip codes or phone numbers, or move the useful parts to a page that gives each area real information. Remove or restyle any hidden text so crawlers and visitors see the same thing; that is the wording Google uses in its recommended actions.<sup><a href="#src-3">3</a></sup> Rewrite stuffed alt text to describe the image.</p>
+
+<h3 id="recheck-density-and-placement-after-the-edit">Recheck density and placement after the edit</h3>
+<p>When the edit is done, <a href="/">run the edited page through the density checker</a> again with the same settings. The density should be down, the placement checks should still pass for the title, H1 and opening, and the distribution map should show the keyword spread through the page instead of piled into a few sections. Then publish the update.</p>
+
+<h3 id="if-you-have-a-manual-action">If you have a manual action</h3>
+<p>Google's Search Console help sets out the order:<sup><a href="#src-3">3</a></sup></p>
+<ol>
+  <li>Open the Manual actions report and see which pages are affected.</li>
+  <li>Fix the issue on all affected pages. Google says fixing only some pages will not get you partly back into results.</li>
+  <li>Make sure Google can reach the pages (no login, no paywall, no robots.txt block, no noindex).</li>
+  <li>Select Request Review. A good request explains the exact issue, describes the steps you took to fix it, and documents the outcome.</li>
+</ol>
+<p>Google says most reconsideration reviews take several days or weeks, and it emails you when the request arrives and when the review is complete.<sup><a href="#src-3">3</a></sup></p>
+<div class="takeaways"><h3 id="checklist" class="tk-h">Keyword stuffing checklist</h3><ul>
+  <li><strong>Read it aloud.</strong> Every keyword you trip over is a candidate to cut.</li>
+  <li><strong>One clear mention in each key spot.</strong> Title, H1, slug, meta description and opening paragraph.</li>
+  <li><strong>Variations everywhere else.</strong> Pronouns, synonyms and specific terms.</li>
+  <li><strong>No lists for search engines.</strong> Towns, zip codes and phone numbers only where a reader needs them.</li>
+  <li><strong>Alt text describes the image.</strong> Never a keyword list.</li>
+  <li><strong>Anchors describe the target page.</strong> Not the same keyword on every link.</li>
+  <li><strong>Nothing hidden.</strong> Select all on the page and check the code for off-screen or zero-size text.</li>
+  <li><strong>Measure last.</strong> Check density and distribution after the edit, not while writing.</li>
+</ul></div>
+
+<section class="b-faq" aria-labelledby="faq"><h2 id="faq">FAQs</h2><div class="faq"><details><summary>Is keyword stuffing illegal?</summary><div class="a"><p>No. Keyword stuffing is not a crime. It breaks Google's spam policies, which are rules for appearing in Google Search, not laws. The consequence is in search: Google says pages that violate its policies may rank lower or not appear in results at all.</p></div></details><details><summary>How many times can I use a keyword before it counts as stuffing?</summary><div class="a"><p>Google publishes no number. Its spam policies describe stuffing by intent and effect: keywords repeated until they sound unnatural, or placed in lists and out of context to manipulate rankings. Use the keyword once in the title, H1, URL and opening paragraph, then only where a sentence needs it. If a passage reads badly aloud, it has too many.</p></div></details><details><summary>Does Google penalize keyword stuffing?</summary><div class="a"><p>Yes. Keyword stuffing is listed in Google's spam policies. Google detects violations with automated systems and human review, and a human reviewer can issue a manual action called "Hidden text and/or keyword stuffing". Affected pages may rank lower or be removed from results until the issue is fixed and a review is requested.</p></div></details><details><summary>Is keyword stuffing good for SEO?</summary><div class="a"><p>No. It puts a page at risk under Google's spam policies, and Google's SEO Starter Guide says excessive repetition is tiring for users. Google also says its language matching systems can understand a page without the exact terms repeated, so stuffing adds risk without adding relevance.</p></div></details><details><summary>What is a good keyword density to stay safe?</summary><div class="a"><p>There is no Google-approved density. Many writers use a range of about 0.5% to 2.5% as a guardrail, and some tools flag anything above 3%, but these are rules of thumb. Compare your page with the pages that rank for the same keyword, and read it aloud before trusting any number.</p></div></details><details><summary>How do I optimize content without keyword stuffing?</summary><div class="a"><p>Write the draft for the reader first. Then place the main keyword in the title tag, H1, URL slug, meta description and first paragraph, and use pronouns, synonyms and specific details everywhere else. Keep each page focused on one main keyword and a few close variations, and check density after the edit, not while writing.</p></div></details></div></section>
+<section class="sources" aria-labelledby="sources"><h2 id="sources">Sources</h2><ol><li id="src-1">Google Search Central, Spam policies for Google web search: Keyword stuffing; Hidden text and link abuse; Link spam (last updated 23 Nov 2026). <a href="https://developers.google.com/search/docs/essentials/spam-policies" rel="noopener" target="_blank">https://developers.google.com/search/docs/essentials/spam-policies</a></li><li id="src-2">Google Search Central, SEO Starter Guide: Things we believe you shouldn&#x27;t focus on; Expect your readers&#x27; search terms (last updated 10 Dec 2025). <a href="https://developers.google.com/search/docs/fundamentals/seo-starter-guide" rel="noopener" target="_blank">https://developers.google.com/search/docs/fundamentals/seo-starter-guide</a></li><li id="src-3">Google Search Console Help, Manual Actions report: What is a manual action; How do I fix the problem; Hidden text and/or keyword stuffing. <a href="https://support.google.com/webmasters/answer/9044175" rel="noopener" target="_blank">https://support.google.com/webmasters/answer/9044175</a></li></ol></section>
+<div class="cite"><b>Cite or link to this guide</b>Using this guide in your own article, course or docs? Copy the link below.<code>&lt;a href=&quot;https://keyworddensitychecker.co/guides/keyword-stuffing/&quot;&gt;Keyword Stuffing: What It Is, What It Looks Like and How to Fix It&lt;/a&gt; (Vijay Srinivassan, Keyword Density Checker, 2026)</code><button type="button" data-copy="&lt;a href=&quot;https://keyworddensitychecker.co/guides/keyword-stuffing/&quot;&gt;Keyword Stuffing: What It Is, What It Looks Like and How to Fix It&lt;/a&gt; (Vijay Srinivassan, Keyword Density Checker, 2026)" data-msg="Citation copied"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="9" y="9" width="12" height="12" rx="2"/><path d="M5 15V5a2 2 0 0 1 2-2h10"/></svg> Copy HTML link</button></div>
+<aside class="author" aria-label="About the author"><span class="av">VS</span><div><small>Written by</small><h2><a href="/guides/author/vijay-srinivassan/" style="color:inherit;text-decoration:none">Vijay Srinivassan</a></h2><div class="role">AEO Strategist, Maximus Labs</div><p>Vijay Srinivassan is an AEO strategist at Maximus Labs, working on how content gets found in Google and cited by AI answer engines such as ChatGPT, Perplexity and Google AI Overviews.</p><div class="links"><a href="/guides/author/vijay-srinivassan/">More from Vijay</a></div></div></aside>
+      </article>
+    </div>
+    <aside class="rail">
+      <div class="rail-cta"><b>Is your keyword used the right number of times?</b><p>Paste your draft or a URL. Free, no sign-up, no word limit.</p><a class="btn btn-signal" href="/#checker">Check keyword density</a></div>
+      <div class="share"><h3>Share</h3><div class="row"><a href="https://www.linkedin.com/sharing/share-offsite/?url=https://keyworddensitychecker.co/guides/keyword-stuffing/" target="_blank" rel="noopener" aria-label="Share on LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M4.98 3.5a2.5 2.5 0 1 1 0 5 2.5 2.5 0 0 1 0-5ZM3 9.5h4V21H3zM9.5 9.5h3.8v1.6h.06c.53-1 1.83-2.06 3.76-2.06 4.02 0 4.76 2.65 4.76 6.09V21h-4v-5.2c0-1.24-.02-2.84-1.73-2.84-1.73 0-2 1.35-2 2.75V21h-4z"/></svg></a><a href="https://x.com/intent/post?url=https://keyworddensitychecker.co/guides/keyword-stuffing/" target="_blank" rel="noopener" aria-label="Share on X"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 3h3.1l-6.8 7.8L21.8 21h-6.3l-4.9-6.4L5 21H1.9l7.3-8.3L1.5 3h6.4l4.4 5.9zm-1.1 16.2h1.7L7.2 4.7H5.4z"/></svg></a><button type="button" data-copy="https://keyworddensitychecker.co/guides/keyword-stuffing/" data-msg="Link copied" aria-label="Copy link"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/></svg></button></div></div>
+    </aside>
+  </div>
+</section>
+<section class="rel" aria-labelledby="rel"><div class="wrap"><h2 id="rel">Keep reading</h2><div class="cards"><a class="gcard" href="/guides/what-is-keyword-density-in-seo/" data-cat="keyword-density"><span class="im"><img src="/guides/what-is-keyword-density-in-seo/keyword-density-formula.png" alt="Keyword density formula card: keyword uses divided by total words, times 100, with the example 10 uses in 500 words equals 2%" loading="lazy" width="1200" height="630"></span><span class="bd"><span class="cat">Keyword density</span><h3>What is keyword density in SEO?</h3><p>The formula with worked examples and a calculator, what Google&#x27;s own documentation says about repeating keywords, a sensible range to check a draft against, and where your keyword should go instead.</p><span class="meta"><span>28 Nov 2026</span><span aria-hidden="true">·</span><span>5 min read</span></span></span></a></div></div></section>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fcols">
+      <div><h4>Tools</h4><a href="/#checker" data-goto="keywords">Keyword density checker</a><a href="/#checker" data-goto="placement">Keyword placement audit</a><a href="/#checker" data-goto="distribution">Keyword distribution map</a><a href="/#checker" data-goto="readability">Word counter</a><a href="/#checker" data-goto="compare">Competitor density compare</a><a href="/internal-link-checker/">Internal link checker</a></div>
+      <div><h4>Guides</h4><a href="/guides/">All guides</a><a href="/#ideal">What is keyword density?</a><a href="/#ideal">Ideal keyword density</a><a href="/#faq">Keyword stuffing, explained</a><a href="/#compare-tools">Ways to check density</a></div>
+      <div><h4>Company</h4><a href="/#method">Our method</a><a href="/#how">How it works</a><a href="mailto:hello@keyworddensitychecker.co">Contact</a></div>
+      <div><h4>Legal</h4><a href="/#method">Privacy</a><a href="/#faq">Terms of use</a></div>
+    </div>
+    <div class="fbot">
+      <div>
+        <a href="/" class="logo"><svg viewBox="0 0 32 24" aria-hidden="true"><rect x="1" y="13" width="5.5" height="10" rx="1.6" fill="#fff"/><rect x="9.5" y="7.5" width="5.5" height="15.5" rx="1.6" fill="#fff"/><rect x="18" y="2" width="5.5" height="21" rx="1.6" fill="#ff6b42"/><circle cx="28.5" cy="5" r="2.6" fill="#fff"/></svg>Keyword Density Checker</a>
+        <p>A free keyword density checker for SEO writers and editors. Phrase density, goal checks, placement audits and competitor comparison, all in your browser.</p>
+      </div>
+    </div>
+    <div class="fbot" style="margin-top:24px;padding-top:20px"><span>© 2026 Keyword Density Checker. All rights reserved.</span><span>Made for people who write for search.</span></div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status"></div>
+
+<script>
+(() => {
+'use strict';
+
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+$('#dd > button').addEventListener('click', e => { e.stopPropagation(); const dd = $('#dd'); dd.classList.toggle('open'); e.currentTarget.setAttribute('aria-expanded', dd.classList.contains('open')); });
+document.addEventListener('click', e => { if (!e.target.closest('#dd')) $('#dd').classList.remove('open'); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape') { $('#dd').classList.remove('open'); $('#hdr').classList.remove('open'); } });
+$('#menuBtn').addEventListener('click', () => $('#hdr').classList.toggle('open'));
+function toast(msg) { const t = $('#toast'); if (!t) return; t.textContent = msg; t.classList.add('show'); clearTimeout(toast.t); toast.t = setTimeout(() => t.classList.remove('show'), 2200); }
+function copyText(text, msg) { (navigator.clipboard ? navigator.clipboard.writeText(text) : Promise.reject()).then(() => toast(msg || 'Copied'), () => { const ta = document.createElement('textarea'); ta.value = text; document.body.appendChild(ta); ta.select(); try { document.execCommand('copy'); toast(msg || 'Copied'); } catch (e) {} ta.remove(); }); }
+$$('[data-copy]').forEach(b => b.addEventListener('click', () => copyText(b.dataset.copy, b.dataset.msg)));
+
+
+// reading progress
+const prog = $('#prog'), art = $('.art');
+function onScroll() { if (!art) return; const r = art.getBoundingClientRect(), h = r.height - innerHeight * .6; prog.style.width = Math.max(0, Math.min(100, (-r.top + 80) / Math.max(1, h) * 100)) + '%'; }
+addEventListener('scroll', onScroll, { passive: true }); onScroll();
+// table of contents: highlight the section in view
+const links = $$('.toc a'), heads = links.map(a => document.getElementById(a.hash.slice(1))).filter(Boolean);
+if ('IntersectionObserver' in window && heads.length) {
+  const seen = new Map();
+  const io = new IntersectionObserver(es => { es.forEach(e => seen.set(e.target.id, e.isIntersecting ? e.boundingClientRect.top : null));
+    let cur = null; for (const h of heads) { if (h.getBoundingClientRect().top < 140) cur = h.id; }
+    links.forEach(a => a.classList.toggle('on', a.hash.slice(1) === cur)); }, { rootMargin: '-80px 0px -60% 0px' });
+  heads.forEach(h => io.observe(h));
+}
+
+})();
+</script>
+</body>
+</html>
