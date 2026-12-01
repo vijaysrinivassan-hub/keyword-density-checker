@@ -1,6 +1,17 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "items": [
+  {
+   "title": "LSI keywords: meaning, the Google myth and what to use",
+   "url": "/guides/lsi-keywords/",
+   "dek": "A plain definition with examples, where latent semantic indexing came from, what Google has said about it, and a way to find and use related terms without stuffing, with a free coverage check.",
+   "category": "Related keywords",
+   "date": "2026-12-01",
+   "date_label": "1 Dec 2026",
+   "minutes": 13,
+   "image": "/guides/lsi-keywords/lsi-keywords-hero.png",
+   "image_alt": "LSI keywords explained: LSI means latent semantic indexing, a 1988 retrieval patent; Google's John Mueller says there is no such thing as LSI keywords; what matters is related terms that cover the topic"
+  },
   {
    "title": "Keyword stuffing: examples and how to fix it",
    "url": "/guides/keyword-stuffing/",
