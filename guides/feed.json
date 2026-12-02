@@ -1,6 +1,17 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "items": [
+  {
+   "title": "How many keywords per page: the answer by word count",
+   "url": "/guides/how-many-keywords-per-page/",
+   "dek": "One primary keyword, two to five secondaries, a test for which keywords share a page, and how many times to use the main one at your word count, with a lookup table and a calculator.",
+   "category": "Keyword placement",
+   "date": "2026-12-02",
+   "date_label": "2 Dec 2026",
+   "minutes": 14,
+   "image": "/guides/how-many-keywords-per-page/how-many-keywords-per-page-hero.png",
+   "image_alt": "How many keywords per page: one primary keyword, two to five secondary keywords with the same intent, and related terms as the topic needs, with uses set by total words times density divided by 100"
+  },
   {
    "title": "LSI keywords: meaning, the Google myth and what to use",
    "url": "/guides/lsi-keywords/",
