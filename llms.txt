@@ -22,6 +22,7 @@
 
 - [Keyword density checker](https://keyworddensitychecker.co/#checker): the tool itself
 - [Internal link checker](https://keyworddensitychecker.co/internal-link-checker/): every internal and external link on a page, where it sits (body, navigation, header, footer, sidebar), its anchor text, rel attributes, and linking issues such as generic anchors, empty links and nofollow on internal links
+- [Resume keyword checker](https://keyworddensitychecker.co/resume-keyword-checker/): paste a job description and a resume to see a weighted keyword match score, the missing keywords to add first, spelling variants to fix, keywords that only appear in the Skills list, and basic resume checks (contact details, section headings, bullets with numbers, length). Runs in the browser; .docx and .txt uploads are read locally.
 - [What is keyword density and what is a good number](https://keyworddensitychecker.co/#ideal): definition, both formulas, working ranges
 - [How we count](https://keyworddensitychecker.co/#method): tokenising, phrase and privacy rules
 - [FAQ](https://keyworddensitychecker.co/#faq): ideal density, keyword stuffing, stop words, limits, privacy
